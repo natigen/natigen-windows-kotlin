@@ -45,8 +45,19 @@ The snapshot covers MinGW-w64 7.0.0 (Kotlin/Native 2.5.0 `msys2-mingw-w64-x86_64
 
 ### Limitations
 
-- Headers are MinGW-w64's, not the Microsoft Windows SDK. Kotlin/Native links `mingwX64` against MinGW-w64 import libraries, so these match the linker. APIs newer than MinGW-w64 7.0.0 are absent. Draft #1 explores the MSVC/Microsoft SDK route separately.
+- Headers are MinGW-w64's, not the Microsoft Windows SDK. Kotlin/Native links `mingwX64` against MinGW-w64 import libraries, so these match the linker. APIs newer than MinGW-w64 7.0.0 are absent. The generation experiment from #1 (see below) explores the MSVC/Microsoft SDK route separately.
 - x86_64 only. Kotlin/Native has no Windows ARM64 target.
 - No runtime acceptance: there is no Windows host or CI runner here, and Wine is not installed. Linking and the PE import table are the only evidence.
 - CI runs the tool unit tests and checks for workflow drift only. Native generation needs the unmerged natigen-kotlin Windows target and a K/N MinGW sysroot, so it stays local for now.
 - No WinMD/WinRT and no COM classes. Unicode `W` entry points are used (`-DUNICODE`).
+## Generation experiment
+
+Install Microsoft's Windows SDK and provide the native Natigen CLI and Kotlin worker binaries for the generation host. Use a pinned SDK version and explicit paths. For example, in PowerShell:
+
+```powershell
+python tools/generate_win32.py --sdk-include 'C:/Program Files (x86)/Windows Kits/10/Include' --sdk-version 10.0.26100.0 --cli ./natigen-cli.exe --worker ./natigen-kotlin.exe
+```
+
+The command uses SDK C headers and the MSVC target for parsing, and writes a local `.def` to `.natigen-work/generated/windows/`. Re-run with `--check` after generation. The example requires compatible Windows executables; it does not establish availability of an upstream Windows worker. The generated definition and its SDK-dependent flags are experimental until verified by Kotlin/Native cinterop and a Windows runtime test. Do not commit the work directory.
+
+Run the platform-independent launcher configuration tests with `python -m unittest discover -s tests`.
