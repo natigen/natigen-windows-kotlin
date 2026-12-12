@@ -22,6 +22,14 @@ class GenerateModuleTest(unittest.TestCase):
         self.assertEqual(["-include", "windows.h", "-DUNICODE"], windows["compiler_options"])
         self.assertEqual(["windows"], list(request["platforms"]))
 
+    def test_import_library_becomes_linker_opts_before_the_separator(self):
+        plain = "headers = windows.h pdh.h\nheaderFilter = pdh.h\npackage = pdh\n"
+        self.assertEqual(plain + "linkerOpts = -lpdh\n", generate_module.with_import_library(plain, "pdh"))
+        separated = "package = x\n---\nstatic int f(void) { return 0; }\n"
+        self.assertEqual("package = x\nlinkerOpts = -lx\n---\nstatic int f(void) { return 0; }\n", generate_module.with_import_library(separated, "x"))
+        with self.assertRaises(SystemExit):
+            generate_module.with_import_library("linkerOpts = -lx\n", "x")
+
     def test_newest_sysroot_with_headers_wins(self):
         with tempfile.TemporaryDirectory() as d:
             deps = Path(d)
@@ -61,6 +69,7 @@ class InventoryTest(unittest.TestCase):
 
 
 class VerifyImportsTest(unittest.TestCase):
+    KERNEL32 = {"KERNEL32.dll": verify_imports.EXPECTED["KERNEL32.dll"]}
     SAMPLE = """
   DLL Name: KERNEL32.dll
   vma:  Hint/Ord Member-Name Bound-To
@@ -76,11 +85,18 @@ class VerifyImportsTest(unittest.TestCase):
         imports = verify_imports.parse_imports(self.SAMPLE)
         self.assertIn("CreateToolhelp32Snapshot", imports["KERNEL32.dll"])
         self.assertEqual({"malloc"}, imports["msvcrt.dll"])
-        self.assertEqual([], verify_imports.missing(imports))
+        self.assertEqual([], verify_imports.missing(imports, self.KERNEL32))
+        self.assertIn("pdh.dll!PdhOpenQueryW", verify_imports.missing(imports))
 
     def test_reports_missing_imports(self):
         imports = verify_imports.parse_imports(self.SAMPLE.replace("Process32NextW", "Other"))
-        self.assertEqual(["KERNEL32.dll!Process32NextW"], verify_imports.missing(imports))
+        self.assertEqual(["KERNEL32.dll!Process32NextW"], verify_imports.missing(imports, self.KERNEL32))
+
+    def test_every_catalog_import_library_is_checked(self):
+        catalog = json.loads(generate_module.CATALOG.read_text())
+        checked = {dll.lower().removesuffix(".dll") for dll in verify_imports.EXPECTED}
+        for module, entry in catalog.items():
+            self.assertIn(entry["import_library"], checked, module)
 
 
 if __name__ == "__main__":

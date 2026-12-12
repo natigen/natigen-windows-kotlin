@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Check that a linked mingwX64 executable imports the Win32 functions the pilot binds.
+"""Check that a linked mingwX64 executable imports the Win32 functions the sample binds.
 
 Cross-link evidence only: it reads the PE import table with llvm-objdump and runs nothing.
 """
@@ -10,6 +10,13 @@ import sys
 
 EXPECTED = {
     "KERNEL32.dll": ["CreateToolhelp32Snapshot", "Process32FirstW", "Process32NextW", "K32GetProcessMemoryInfo"],
+    "ADVAPI32.dll": ["ConvertStringSidToSidW", "ConvertSidToStringSidW", "GetNamedSecurityInfoW"],
+    "IPHLPAPI.DLL": ["GetNumberOfInterfaces"],
+    "pdh.dll": ["PdhOpenQueryW", "PdhCloseQuery"],
+    "POWRPROF.dll": ["GetPwrCapabilities"],
+    "USERENV.dll": ["GetProfilesDirectoryW"],
+    "wevtapi.dll": ["EvtOpenChannelEnum", "EvtClose"],
+    "WTSAPI32.dll": ["WTSQuerySessionInformationW", "WTSFreeMemory"],
 }
 
 

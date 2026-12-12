@@ -6,6 +6,12 @@ names: "ci"
 _checkout: {uses: "actions/checkout@v4", with: "persist-credentials": false}
 _mise: {uses: "jdx/mise-action@v2", with: {install_args: "cue"}}
 
+// natigen-kotlin revision whose Windows target generates the definitions (natigen-kotlin#9).
+_natigenKotlinRef: "bc85eb87e162cdfcb2d33fae6b01605c093330f1"
+_llvmMajor:        "18"
+_natigenKotlin:    "$PWD/natigen-kotlin/cli/build/bin/linuxX64/releaseExecutable/natigen.kexe"
+_sampleExe:        "sample/build/bin/mingwX64/releaseExecutable/sample.exe"
+
 workflows: ci: {
 	name: "CI"
 	on: {
@@ -26,6 +32,42 @@ workflows: ci: {
 				_mise,
 				{name: "Regenerate", run: "ci/generate.sh"},
 				{name: "Check for drift", run: "git diff --exit-code .github/workflows"},
+			]
+		}
+		native: {
+			name:      "Generate, cinterop and link mingwX64"
+			"runs-on": "ubuntu-24.04"
+			env: {
+				LLVM_INCLUDE_DIR: "/usr/lib/llvm-\(_llvmMajor)/include"
+				LIBCLANG_PATH:    "/usr/lib/llvm-\(_llvmMajor)/lib"
+				LD_LIBRARY_PATH:  "/usr/lib/llvm-\(_llvmMajor)/lib"
+			}
+			steps: [
+				_checkout,
+				{
+					uses: "actions/checkout@v4"
+					with: {
+						repository:            "natigen/natigen-kotlin"
+						ref:                   _natigenKotlinRef
+						path:                  "natigen-kotlin"
+						"persist-credentials": false
+					}
+				},
+				{name: "Install libclang and llvm-objdump \(_llvmMajor)", run: "sudo apt-get update && sudo apt-get install -y --no-install-recommends libclang-\(_llvmMajor)-dev llvm-\(_llvmMajor)"},
+				{uses: "jdx/mise-action@v2"},
+				{name: "Build natigen-kotlin", run: "cd natigen-kotlin && mise trust && mise install && mise x -- gradle :cli:linkReleaseExecutableLinuxX64 --console=plain"},
+				{name: "Generate definitions and link sample.exe", run: "mise x -- gradle :sample:linkReleaseExecutableMingwX64 -PnatigenKotlin=\(_natigenKotlin) --console=plain"},
+				{name: "Check PE imports", run: "python3 tools/verify_imports.py \(_sampleExe) --objdump /usr/lib/llvm-\(_llvmMajor)/bin/llvm-objdump"},
+				{uses: "actions/upload-artifact@v4", with: {name: "sample-mingwX64", path: _sampleExe, "if-no-files-found": "error"}},
+			]
+		}
+		runtime: {
+			name:      "Run sample.exe on Windows x64"
+			needs:     "native"
+			"runs-on": "windows-2025"
+			steps: [
+				{uses: "actions/download-artifact@v4", with: name: "sample-mingwX64"},
+				{name: "Run", run: "./sample.exe", shell: "pwsh"},
 			]
 		}
 		tools: {

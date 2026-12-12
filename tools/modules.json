@@ -12,5 +12,61 @@
     "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601", "-DPSAPI_VERSION=2"],
     "import_library": "kernel32",
     "reason": "Process status API; PSAPI_VERSION=2 maps the calls to the K32* exports of kernel32"
+  },
+  "iphlpapi": {
+    "header": "iphlpapi.h",
+    "prelude": ["winsock2.h", "windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "iphlpapi",
+    "reason": "IP Helper: network interfaces, adapters, routes; winsock2.h must precede windows.h"
+  },
+  "wtsapi": {
+    "header": "wtsapi32.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "wtsapi32",
+    "reason": "Remote Desktop Services sessions (WTS*)"
+  },
+  "userenv": {
+    "header": "userenv.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "userenv",
+    "reason": "User profiles and environment blocks"
+  },
+  "powrprof": {
+    "header": "powrprof.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "powrprof",
+    "reason": "Power capabilities and power schemes"
+  },
+  "pdh": {
+    "header": "pdh.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "pdh",
+    "reason": "Performance Data Helper counters"
+  },
+  "sddl": {
+    "header": "sddl.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "advapi32",
+    "reason": "SID and security descriptor string conversion"
+  },
+  "aclapi": {
+    "header": "aclapi.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "advapi32",
+    "reason": "Access control lists and named object security"
+  },
+  "winevt": {
+    "header": "winevt.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "wevtapi",
+    "reason": "Windows Event Log (Evt*)"
   }
 }
