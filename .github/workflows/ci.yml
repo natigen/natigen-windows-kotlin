@@ -1,0 +1,34 @@
+# Generated from ci/workflows.cue by ci/generate.sh. Do not edit.
+name: CI
+"on":
+  pull_request: {}
+  workflow_dispatch: {}
+permissions:
+  contents: read
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  workflows:
+    name: Generated workflows are up to date
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: jdx/mise-action@v2
+        with:
+          install_args: cue
+      - name: Regenerate
+        run: ci/generate.sh
+      - name: Check for drift
+        run: git diff --exit-code .github/workflows
+  tools:
+    name: Inventory and generator tools
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Unit tests
+        run: python3 -m unittest discover -s tools -p 'test_*.py' -v

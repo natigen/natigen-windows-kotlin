@@ -1,0 +1,16 @@
+{
+  "toolhelp": {
+    "header": "tlhelp32.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601"],
+    "import_library": "kernel32",
+    "reason": "Tool Help snapshots (processes, threads, modules); not part of platform.windows"
+  },
+  "psapi": {
+    "header": "psapi.h",
+    "prelude": ["windows.h"],
+    "defines": ["-DUNICODE", "-D_WIN32_WINNT=0x0601", "-DPSAPI_VERSION=2"],
+    "import_library": "kernel32",
+    "reason": "Process status API; PSAPI_VERSION=2 maps the calls to the K32* exports of kernel32"
+  }
+}

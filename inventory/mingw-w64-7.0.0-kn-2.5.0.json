@@ -1,0 +1,7621 @@
+{
+ "schema": 1,
+ "target": "mingw_x64",
+ "triple": "x86_64-w64-mingw32",
+ "sysroot": "msys2-mingw-w64-x86_64-2",
+ "mingw_w64_version": "7.0.0",
+ "kotlin_native": "2.5.0",
+ "counts": {
+  "headers": 1475,
+  "import_libraries": 857,
+  "provided_direct": 52,
+  "provided_transitive": 191,
+  "candidates": 1232
+ },
+ "platform_libraries": [
+  {
+   "package": "platform.builtin",
+   "headers": [],
+   "transitive_count": 0,
+   "problems": []
+  },
+  {
+   "package": "platform.gdiplus",
+   "headers": [
+    "wtypes.h",
+    "minwindef.h",
+    "wtypes.h",
+    "gdiplus/gdiplus.h"
+   ],
+   "transitive_count": 164,
+   "problems": []
+  },
+  {
+   "package": "platform.iconv",
+   "headers": [
+    "iconv.h"
+   ],
+   "transitive_count": 16,
+   "problems": []
+  },
+  {
+   "package": "platform.opengl32",
+   "headers": [
+    "GL/gl.h",
+    "GL/glext.h"
+   ],
+   "transitive_count": 152,
+   "problems": []
+  },
+  {
+   "package": "platform.posix",
+   "headers": [
+    "assert.h",
+    "complex.h",
+    "ctype.h",
+    "dirent.h",
+    "errno.h",
+    "fcntl.h",
+    "fenv.h",
+    "float.h",
+    "ftw.h",
+    "getopt.h",
+    "inttypes.h",
+    "libgen.h",
+    "limits.h",
+    "locale.h",
+    "math.h",
+    "memory.h",
+    "pthread.h",
+    "sched.h",
+    "search.h",
+    "semaphore.h",
+    "setjmp.h",
+    "signal.h",
+    "stdint.h",
+    "stdio.h",
+    "stdlib.h",
+    "string.h",
+    "time.h",
+    "uchar.h",
+    "unistd.h",
+    "utime.h",
+    "wchar.h",
+    "wctype.h"
+   ],
+   "transitive_count": 64,
+   "problems": []
+  },
+  {
+   "package": "platform.windows",
+   "headers": [
+    "wtypes.h",
+    "minwindef.h",
+    "windows.h",
+    "commctrl.h",
+    "dwmapi.h",
+    "shlobj.h",
+    "shlwapi.h",
+    "shobjidl.h",
+    "urlmon.h",
+    "usp10.h",
+    "uxtheme.h",
+    "vfw.h",
+    "wininet.h",
+    "winsock2.h",
+    "ws2tcpip.h",
+    "ws2def.h"
+   ],
+   "transitive_count": 180,
+   "problems": []
+  },
+  {
+   "package": "platform.winhttp",
+   "headers": [
+    "wtypes.h",
+    "winhttp.h"
+   ],
+   "transitive_count": 148,
+   "problems": []
+  },
+  {
+   "package": "platform.zlib",
+   "headers": [
+    "zconf.h",
+    "zlib.h"
+   ],
+   "transitive_count": 21,
+   "problems": []
+  }
+ ],
+ "import_libraries": [
+  "CINTIME",
+  "PS5UI",
+  "PSCRIPT5",
+  "UNIDRV",
+  "UNIDRVUI",
+  "acledit",
+  "aclui",
+  "activeds",
+  "admparse",
+  "admwprox",
+  "adptif",
+  "adsiisex",
+  "adsldpc",
+  "advapi32",
+  "advpack",
+  "agentanm",
+  "akscoinst",
+  "alrsvc",
+  "amstrmid",
+  "apcups",
+  "apphelp",
+  "appmgmts",
+  "appmgr",
+  "aqueue",
+  "asp",
+  "aspperf",
+  "asycfilt",
+  "atkctrs",
+  "atl",
+  "atmlib",
+  "atrace",
+  "audiosrv",
+  "authz",
+  "autodisc",
+  "avicap32",
+  "avifil32",
+  "avrt",
+  "azroles",
+  "basesrv",
+  "batmeter",
+  "batt",
+  "bcrypt",
+  "bootvid",
+  "browser",
+  "bthci",
+  "bthprops",
+  "cabinet",
+  "cabview",
+  "cards",
+  "catsrv",
+  "catsrvut",
+  "ccfgnt",
+  "cdfview",
+  "cdm",
+  "certcli",
+  "cfgbkend",
+  "cfgmgr32",
+  "chtskdic",
+  "cimwin32",
+  "classpnp",
+  "clb",
+  "clbcatq",
+  "clfsw32",
+  "cliconfg",
+  "clusapi",
+  "cmcfg32",
+  "cmdial32",
+  "cmpbk32",
+  "cmutil",
+  "cnetcfg",
+  "cnvfat",
+  "coadmin",
+  "colbact",
+  "comctl32",
+  "comdlg32",
+  "compstui",
+  "comres",
+  "comsetup",
+  "comsnap",
+  "comsvcs",
+  "comuid",
+  "connect",
+  "console",
+  "corpol",
+  "credui",
+  "crtdll",
+  "crypt32",
+  "cryptdlg",
+  "cryptdll",
+  "cryptext",
+  "cryptnet",
+  "cryptsp",
+  "cryptsvc",
+  "cryptui",
+  "cryptxml",
+  "cscapi",
+  "cscdll",
+  "cscui",
+  "csrsrv",
+  "d2d1",
+  "d3d11",
+  "d3d8thk",
+  "d3d9",
+  "d3dcompiler",
+  "d3dcompiler_33",
+  "d3dcompiler_34",
+  "d3dcompiler_35",
+  "d3dcompiler_36",
+  "d3dcompiler_37",
+  "d3dcompiler_38",
+  "d3dcompiler_39",
+  "d3dcompiler_40",
+  "d3dcompiler_41",
+  "d3dcompiler_42",
+  "d3dcompiler_43",
+  "d3dcompiler_46",
+  "d3dcompiler_47",
+  "d3dcsx_46",
+  "d3dcsxd",
+  "d3dcsxd_43",
+  "d3dx10",
+  "d3dx10_33",
+  "d3dx10_34",
+  "d3dx10_35",
+  "d3dx10_36",
+  "d3dx10_37",
+  "d3dx10_38",
+  "d3dx10_39",
+  "d3dx10_40",
+  "d3dx10_41",
+  "d3dx10_42",
+  "d3dx10_43",
+  "d3dx11",
+  "d3dx11_42",
+  "d3dx11_43",
+  "d3dx9",
+  "d3dx9_24",
+  "d3dx9_25",
+  "d3dx9_26",
+  "d3dx9_27",
+  "d3dx9_28",
+  "d3dx9_29",
+  "d3dx9_30",
+  "d3dx9_31",
+  "d3dx9_32",
+  "d3dx9_33",
+  "d3dx9_34",
+  "d3dx9_35",
+  "d3dx9_36",
+  "d3dx9_37",
+  "d3dx9_38",
+  "d3dx9_39",
+  "d3dx9_40",
+  "d3dx9_41",
+  "d3dx9_42",
+  "d3dx9_43",
+  "d3dxof",
+  "davclnt",
+  "dbgeng",
+  "dbghelp",
+  "dbnetlib",
+  "dbnmpntw",
+  "dciman32",
+  "dcomp",
+  "ddraw",
+  "delayimp",
+  "devmgr",
+  "devobj",
+  "devrtl",
+  "dhcpcsvc",
+  "dhcpcsvc6",
+  "dhcpsapi",
+  "digest",
+  "dimsntfy",
+  "dimsroam",
+  "dinput",
+  "dinput8",
+  "diskcopy",
+  "dmconfig",
+  "dmdskmgr",
+  "dmivcitf",
+  "dmoguids",
+  "dmutil",
+  "dmvdsitf",
+  "dnsapi",
+  "dnsrslvr",
+  "dpapi",
+  "dpnaddr",
+  "dpnet",
+  "dpnhupnp",
+  "dpnlobby",
+  "dpvoice",
+  "drprov",
+  "ds32gt",
+  "dsauth",
+  "dskquota",
+  "dsound",
+  "dsound3d",
+  "dsprop",
+  "dsquery",
+  "dssec",
+  "dssenh",
+  "dsuiext",
+  "duser",
+  "dwmapi",
+  "dwrite",
+  "dxerr8",
+  "dxerr9",
+  "dxgi",
+  "dxguid",
+  "dxva2",
+  "eappcfg",
+  "eappgnui",
+  "eapphost",
+  "eappprxy",
+  "efsadu",
+  "es",
+  "esent",
+  "esentprf",
+  "eventlog",
+  "evntagnt",
+  "evr",
+  "exstrace",
+  "fastprox",
+  "faultrep",
+  "fcachdll",
+  "fdeploy",
+  "feclient",
+  "filemgmt",
+  "fldrclnr",
+  "fltlib",
+  "fmifs",
+  "fontsub",
+  "framedyn",
+  "ftpctrs2",
+  "ftpmib",
+  "fwpuclnt",
+  "fxsapi",
+  "fxscfgwz",
+  "fxsdrv",
+  "fxsocm",
+  "fxsperf",
+  "fxsroute",
+  "fxsst",
+  "fxst30",
+  "fxstiff",
+  "fxsui",
+  "fxswzrd",
+  "gdi32",
+  "gdiplus",
+  "getuname",
+  "glmf32",
+  "glu32",
+  "gmon",
+  "gpedit",
+  "gpkcsp",
+  "gptext",
+  "guitrn",
+  "hal",
+  "hbaapi",
+  "hgfs",
+  "hid",
+  "hidclass",
+  "hidparse",
+  "hlink",
+  "hmmapi",
+  "hnetcfg",
+  "hnetwiz",
+  "hostmib",
+  "hotplug",
+  "htrn_jis",
+  "httpapi",
+  "httpext",
+  "httpmib",
+  "httpodbc",
+  "htui",
+  "hypertrm",
+  "iashlpr",
+  "iaspolcy",
+  "iassam",
+  "iassvcs",
+  "icaapi",
+  "icfgnt5",
+  "icm32",
+  "icmp",
+  "icmui",
+  "icwconn",
+  "icwdial",
+  "icwdl",
+  "icwphbk",
+  "icwutil",
+  "idq",
+  "ieakeng",
+  "iedkcs32",
+  "ieencode",
+  "iernonce",
+  "iesetup",
+  "igmpagnt",
+  "iis",
+  "iisadmin",
+  "iiscfg",
+  "iisrtl",
+  "iissuba",
+  "iisui",
+  "iisutil",
+  "iiswmi",
+  "imagehlp",
+  "imeshare",
+  "imgutil",
+  "imjp81k",
+  "imjpcus",
+  "imjpdct",
+  "imjputyc",
+  "imm32",
+  "imsinsnt",
+  "imskdic",
+  "inetcfg",
+  "inetcomm",
+  "inetmib1",
+  "infoadmn",
+  "infocomm",
+  "infoctrs",
+  "infosoft",
+  "initpki",
+  "input",
+  "inseng",
+  "iphlpapi",
+  "ipmontr",
+  "ipnathlp",
+  "iprop",
+  "iprtprio",
+  "iprtrmgr",
+  "ipsecsvc",
+  "ipxsap",
+  "irclass",
+  "isatq",
+  "iscomlog",
+  "iscsidsc",
+  "isign32",
+  "iyuv_32",
+  "jet500",
+  "jsproxy",
+  "kd1394",
+  "kdcom",
+  "kerberos",
+  "kernel32",
+  "keymgr",
+  "ks",
+  "ksguid",
+  "ksuser",
+  "ktmw32",
+  "largeint",
+  "linkinfo",
+  "lmmib2",
+  "loadperf",
+  "localspl",
+  "locationapi",
+  "log",
+  "loghours",
+  "lonsint",
+  "lpk",
+  "lprhelp",
+  "lsasrv",
+  "lz32",
+  "m",
+  "mag_hook",
+  "mapi32",
+  "mapistub",
+  "mcastmib",
+  "mcd32",
+  "mcdsrv32",
+  "mchgrcoi",
+  "mciavi32",
+  "mcicda",
+  "mciole32",
+  "mciqtz32",
+  "mciseq",
+  "mciwave",
+  "mdminst",
+  "mf",
+  "mf3216",
+  "mfc42",
+  "mfc42u",
+  "mfplat",
+  "mfuuid",
+  "mgmtapi",
+  "midimap",
+  "migism",
+  "miglibnt",
+  "mincore",
+  "mingw32",
+  "mingwex",
+  "mingwthrd",
+  "mlang",
+  "mll_hp",
+  "mll_mtf",
+  "mll_qic",
+  "mmfutil",
+  "mmutilse",
+  "mobsync",
+  "modemui",
+  "mofd",
+  "moldname",
+  "mpr",
+  "mprapi",
+  "mprddm",
+  "mprmsg",
+  "mprui",
+  "mqad",
+  "mqcertui",
+  "mqdscli",
+  "mqise",
+  "mqlogmgr",
+  "mqperf",
+  "mqrt",
+  "mqrtdep",
+  "mqsec",
+  "mqupgrd",
+  "mqutil",
+  "msacm32",
+  "msadcs",
+  "msado15",
+  "msafd",
+  "msasn1",
+  "mscat32",
+  "mscms",
+  "msctfmonitor",
+  "msdadiag",
+  "msdart",
+  "msdmo",
+  "msdrm",
+  "msdtclog",
+  "msdtcprx",
+  "msdtcstp",
+  "msdtctm",
+  "msdtcuiu",
+  "msftedit",
+  "msgina",
+  "msgr3en",
+  "msgrocm",
+  "msgsvc",
+  "mshtml",
+  "msi",
+  "msimg32",
+  "msimtf",
+  "msir3jp",
+  "msisip",
+  "mslbui",
+  "msls31",
+  "msmqocm",
+  "msobdl",
+  "msobmain",
+  "msoe",
+  "msoeacct",
+  "msoert2",
+  "msoledbsql",
+  "mspatcha",
+  "msports",
+  "msrating",
+  "msrle32",
+  "mssign32",
+  "mssip32",
+  "mstask",
+  "mstlsapi",
+  "msutb",
+  "msv1_0",
+  "msvcirt",
+  "msvcp120_app",
+  "msvcp60",
+  "msvcr100",
+  "msvcr110",
+  "msvcr120",
+  "msvcr120_app",
+  "msvcr120d",
+  "msvcr80",
+  "msvcr90",
+  "msvcr90d",
+  "msvcrt",
+  "msvcrt-os",
+  "msvfw32",
+  "msvidc32",
+  "msw3prt",
+  "mswsock",
+  "msyuv",
+  "mtxclu",
+  "mtxdm",
+  "mtxex",
+  "mtxoci",
+  "mydocs",
+  "ncobjapi",
+  "ncrypt",
+  "ncxpnt",
+  "nddeapi",
+  "nddenb32",
+  "ndfapi",
+  "ndis",
+  "ndisnpp",
+  "netapi32",
+  "netcfgx",
+  "netid",
+  "netlogon",
+  "netman",
+  "netoc",
+  "netplwiz",
+  "netrap",
+  "netshell",
+  "netui0",
+  "netui1",
+  "netui2",
+  "newdev",
+  "nntpapi",
+  "normaliz",
+  "npptools",
+  "nshipsec",
+  "ntdll",
+  "ntdllcrt",
+  "ntdsapi",
+  "ntdsbcli",
+  "ntlanman",
+  "ntlanui",
+  "ntlsapi",
+  "ntmarta",
+  "ntmsapi",
+  "ntoc",
+  "ntoskrnl",
+  "ntprint",
+  "ntshrui",
+  "ntvdm64",
+  "nwprovau",
+  "oakley",
+  "occache",
+  "ocgen",
+  "ocmanage",
+  "ocmsn",
+  "odbc32",
+  "odbc32gt",
+  "odbcbcp",
+  "odbcconf",
+  "odbccp32",
+  "odbccr32",
+  "odbccu32",
+  "odbctrac",
+  "oeimport",
+  "oemiglib",
+  "ole32",
+  "oleacc",
+  "oleaut32",
+  "olecli32",
+  "olecnv32",
+  "oledb32",
+  "oledlg",
+  "olesvr32",
+  "opengl32",
+  "osuninst",
+  "p2p",
+  "p2pcollab",
+  "p2pgraph",
+  "pautoenr",
+  "pcwum",
+  "pdh",
+  "perfctrs",
+  "perfdisk",
+  "perfnet",
+  "perfos",
+  "perfproc",
+  "perfts",
+  "photowiz",
+  "pidgen",
+  "pintlcsd",
+  "policman",
+  "polstore",
+  "portabledeviceguids",
+  "powrprof",
+  "printui",
+  "profmap",
+  "psapi",
+  "psbase",
+  "pschdprf",
+  "pstorec",
+  "pstorsvc",
+  "pthread",
+  "pthread.dll",
+  "qmgr",
+  "qosname",
+  "quartz",
+  "query",
+  "qutil",
+  "qwave",
+  "rasadhlp",
+  "rasapi32",
+  "rasauto",
+  "raschap",
+  "rasctrs",
+  "rasdlg",
+  "rasman",
+  "rasmans",
+  "rasmontr",
+  "rasmxs",
+  "rasppp",
+  "rasrad",
+  "rassapi",
+  "rasser",
+  "rastapi",
+  "rastls",
+  "rdpcfgex",
+  "rdpsnd",
+  "rdpwsx",
+  "regapi",
+  "regsvc",
+  "resutil",
+  "resutils",
+  "riched20",
+  "rnr20",
+  "routetab",
+  "rpcdiag",
+  "rpchttp",
+  "rpcns4",
+  "rpcref",
+  "rpcrt4",
+  "rpcss",
+  "rsaenh",
+  "rstrmgr",
+  "rtm",
+  "rtutils",
+  "runtimeobject",
+  "samlib",
+  "samsrv",
+  "sapi",
+  "scarddlg",
+  "sccbase",
+  "scecli",
+  "scesrv",
+  "schannel",
+  "schedsvc",
+  "sclgntfy",
+  "scredir",
+  "script",
+  "scrnsave",
+  "scrnsavw",
+  "scrobj",
+  "scrrun",
+  "sdhcinst",
+  "seclogon",
+  "secur32",
+  "security",
+  "sens",
+  "sensapi",
+  "senscfg",
+  "sensorsapi",
+  "seo",
+  "serialui",
+  "serwvdrv",
+  "setupapi",
+  "setupqry",
+  "sfc",
+  "sfc_os",
+  "sfcfiles",
+  "sfmapi",
+  "shdocvw",
+  "shell32",
+  "shfolder",
+  "shimeng",
+  "shimgvw",
+  "shlwapi",
+  "shscrap",
+  "shsvcs",
+  "sigtab",
+  "sisbkup",
+  "skdll",
+  "slbcsp",
+  "slc",
+  "slcext",
+  "slwga",
+  "smtpapi",
+  "smtpctrs",
+  "snmpapi",
+  "snmpmib",
+  "snprfdll",
+  "softpub",
+  "spoolss",
+  "sqlsrv32",
+  "sqlxmlx",
+  "srchctls",
+  "srclient",
+  "srrstr",
+  "srvsvc",
+  "ssdpapi",
+  "ssinc",
+  "sspicli",
+  "staxmem",
+  "sti",
+  "sti_ci",
+  "storprop",
+  "streamci",
+  "strmfilt",
+  "strmiids",
+  "svcpack",
+  "sxs",
+  "synceng",
+  "synchronization",
+  "syncui",
+  "sysinv",
+  "sysmod",
+  "syssetup",
+  "t2embed",
+  "tapi32",
+  "tapiperf",
+  "taskschd",
+  "tbs",
+  "tcpmib",
+  "tdh",
+  "traffic",
+  "tsappcmp",
+  "tsbyuv",
+  "tsd32",
+  "tsoc",
+  "txfw32",
+  "ucrt",
+  "ucrtbase",
+  "udhisapi",
+  "ufat",
+  "umandlg",
+  "umdmxfrm",
+  "umpnpmgr",
+  "uniime",
+  "unimdmat",
+  "uniplat",
+  "untfs",
+  "upnp",
+  "upnpui",
+  "url",
+  "urlauth",
+  "urlmon",
+  "usbcamd2",
+  "usbd",
+  "usbport",
+  "user32",
+  "userenv",
+  "usp10",
+  "utildll",
+  "uuid",
+  "uxtheme",
+  "vcruntime140_app",
+  "vdsutil",
+  "verifier",
+  "version",
+  "vfw32",
+  "vgx",
+  "virtdisk",
+  "vmx_mode",
+  "vssapi",
+  "w32time",
+  "w32topl",
+  "w3core",
+  "w3ctrs",
+  "w3dt",
+  "w3isapi",
+  "w3ssl",
+  "w3tp",
+  "wab32",
+  "wabimp",
+  "wamreg",
+  "wbemcore",
+  "wbemupgd",
+  "wbemuuid",
+  "wdigest",
+  "wdmaud",
+  "wdsclient",
+  "wdsclientapi",
+  "wdscore",
+  "wdscsl",
+  "wdsimage",
+  "wdstptc",
+  "wdsupgcompl",
+  "wdsutil",
+  "webcheck",
+  "webclnt",
+  "webhits",
+  "wecapi",
+  "wer",
+  "wevtapi",
+  "wevtfwd",
+  "wiadss",
+  "wiarpc",
+  "wiaservc",
+  "wiashext",
+  "windowsapp",
+  "windowscodecs",
+  "winfax",
+  "winhttp",
+  "wininet",
+  "winipsec",
+  "winmm",
+  "winpthread",
+  "winpthread.dll",
+  "winpthread1",
+  "winrnr",
+  "winscard",
+  "winspool",
+  "winsrv",
+  "winsta",
+  "winstorecompat",
+  "wintrust",
+  "winusb",
+  "wkssvc",
+  "wlanapi",
+  "wlanui",
+  "wlanutil",
+  "wldap32",
+  "wlnotify",
+  "wlstore",
+  "wmcodecdspuuid",
+  "wmi",
+  "wmi2xml",
+  "wmiaprpl",
+  "wmilib",
+  "wmiprop",
+  "wmisvc",
+  "wow64",
+  "wow64cpu",
+  "wow64mib",
+  "wow64win",
+  "wpd_ci",
+  "ws2_32",
+  "ws2help",
+  "wscapi",
+  "wscsvc",
+  "wsdapi",
+  "wshatm",
+  "wshbth",
+  "wslapi",
+  "wsock32",
+  "wtsapi32",
+  "x3daudio",
+  "x3daudio1_2",
+  "x3daudio1_3",
+  "x3daudio1_4",
+  "x3daudio1_5",
+  "x3daudio1_6",
+  "x3daudio1_7",
+  "x3daudiod1_7",
+  "xapofx",
+  "xapofx1_0",
+  "xapofx1_1",
+  "xapofx1_2",
+  "xapofx1_3",
+  "xapofx1_4",
+  "xapofx1_5",
+  "xapofxd1_5",
+  "xaudio2_8",
+  "xinput",
+  "xinput1_1",
+  "xinput1_2",
+  "xinput1_3",
+  "xinput1_4",
+  "xinput9_1_0",
+  "zoneoc"
+ ],
+ "headers": [
+  {
+   "header": "GL/gl.h",
+   "provider": {
+    "package": "platform.opengl32",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "GL/glaux.h",
+   "provider": null
+  },
+  {
+   "header": "GL/glcorearb.h",
+   "provider": null
+  },
+  {
+   "header": "GL/glext.h",
+   "provider": {
+    "package": "platform.opengl32",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "GL/glu.h",
+   "provider": null
+  },
+  {
+   "header": "GL/glxext.h",
+   "provider": null
+  },
+  {
+   "header": "GL/wgl.h",
+   "provider": null
+  },
+  {
+   "header": "GL/wglext.h",
+   "provider": null
+  },
+  {
+   "header": "KHR/khrplatform.h",
+   "provider": null
+  },
+  {
+   "header": "_bsd_types.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "_cygwin.h",
+   "provider": null
+  },
+  {
+   "header": "_dbdao.h",
+   "provider": null
+  },
+  {
+   "header": "_mingw.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "_mingw_dxhelper.h",
+   "provider": null
+  },
+  {
+   "header": "_mingw_mac.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "_mingw_off_t.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "_mingw_secapi.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "_mingw_stat64.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "_mingw_stdarg.h",
+   "provider": null
+  },
+  {
+   "header": "_mingw_unicode.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "_timeval.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "accctrl.h",
+   "provider": null
+  },
+  {
+   "header": "aclapi.h",
+   "provider": null
+  },
+  {
+   "header": "aclui.h",
+   "provider": null
+  },
+  {
+   "header": "activation.h",
+   "provider": null
+  },
+  {
+   "header": "activaut.h",
+   "provider": null
+  },
+  {
+   "header": "activdbg.h",
+   "provider": null
+  },
+  {
+   "header": "activdbg100.h",
+   "provider": null
+  },
+  {
+   "header": "activecf.h",
+   "provider": null
+  },
+  {
+   "header": "activeds.h",
+   "provider": null
+  },
+  {
+   "header": "activprof.h",
+   "provider": null
+  },
+  {
+   "header": "activscp.h",
+   "provider": null
+  },
+  {
+   "header": "adc.h",
+   "provider": null
+  },
+  {
+   "header": "adhoc.h",
+   "provider": null
+  },
+  {
+   "header": "admex.h",
+   "provider": null
+  },
+  {
+   "header": "adoctint.h",
+   "provider": null
+  },
+  {
+   "header": "adodef.h",
+   "provider": null
+  },
+  {
+   "header": "adogpool.h",
+   "provider": null
+  },
+  {
+   "header": "adogpool_backcompat.h",
+   "provider": null
+  },
+  {
+   "header": "adoguids.h",
+   "provider": null
+  },
+  {
+   "header": "adoid.h",
+   "provider": null
+  },
+  {
+   "header": "adoint.h",
+   "provider": null
+  },
+  {
+   "header": "adoint_backcompat.h",
+   "provider": null
+  },
+  {
+   "header": "adojet.h",
+   "provider": null
+  },
+  {
+   "header": "adomd.h",
+   "provider": null
+  },
+  {
+   "header": "adptif.h",
+   "provider": null
+  },
+  {
+   "header": "adsdb.h",
+   "provider": null
+  },
+  {
+   "header": "adserr.h",
+   "provider": null
+  },
+  {
+   "header": "adshlp.h",
+   "provider": null
+  },
+  {
+   "header": "adsiid.h",
+   "provider": null
+  },
+  {
+   "header": "adsnms.h",
+   "provider": null
+  },
+  {
+   "header": "adsprop.h",
+   "provider": null
+  },
+  {
+   "header": "adssts.h",
+   "provider": null
+  },
+  {
+   "header": "adtgen.h",
+   "provider": null
+  },
+  {
+   "header": "advpub.h",
+   "provider": null
+  },
+  {
+   "header": "af_irda.h",
+   "provider": null
+  },
+  {
+   "header": "afxres.h",
+   "provider": null
+  },
+  {
+   "header": "agtctl.h",
+   "provider": null
+  },
+  {
+   "header": "agterr.h",
+   "provider": null
+  },
+  {
+   "header": "agtsvr.h",
+   "provider": null
+  },
+  {
+   "header": "alg.h",
+   "provider": null
+  },
+  {
+   "header": "alink.h",
+   "provider": null
+  },
+  {
+   "header": "amaudio.h",
+   "provider": null
+  },
+  {
+   "header": "amstream.h",
+   "provider": null
+  },
+  {
+   "header": "amvideo.h",
+   "provider": null
+  },
+  {
+   "header": "ansidecl.h",
+   "provider": null
+  },
+  {
+   "header": "apdevpkey.h",
+   "provider": null
+  },
+  {
+   "header": "apiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "apisetcconv.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "appmgmt.h",
+   "provider": null
+  },
+  {
+   "header": "aqadmtyp.h",
+   "provider": null
+  },
+  {
+   "header": "asptlb.h",
+   "provider": null
+  },
+  {
+   "header": "assert.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "atacct.h",
+   "provider": null
+  },
+  {
+   "header": "atalkwsh.h",
+   "provider": null
+  },
+  {
+   "header": "atsmedia.h",
+   "provider": null
+  },
+  {
+   "header": "audevcod.h",
+   "provider": null
+  },
+  {
+   "header": "audioapotypes.h",
+   "provider": null
+  },
+  {
+   "header": "audioclient.h",
+   "provider": null
+  },
+  {
+   "header": "audioendpoints.h",
+   "provider": null
+  },
+  {
+   "header": "audioengineendpoint.h",
+   "provider": null
+  },
+  {
+   "header": "audiopolicy.h",
+   "provider": null
+  },
+  {
+   "header": "audiosessiontypes.h",
+   "provider": null
+  },
+  {
+   "header": "austream.h",
+   "provider": null
+  },
+  {
+   "header": "authif.h",
+   "provider": null
+  },
+  {
+   "header": "authz.h",
+   "provider": null
+  },
+  {
+   "header": "aux_ulib.h",
+   "provider": null
+  },
+  {
+   "header": "avifmt.h",
+   "provider": null
+  },
+  {
+   "header": "aviriff.h",
+   "provider": null
+  },
+  {
+   "header": "avrfsdk.h",
+   "provider": null
+  },
+  {
+   "header": "avrt.h",
+   "provider": null
+  },
+  {
+   "header": "axextendenums.h",
+   "provider": null
+  },
+  {
+   "header": "azroles.h",
+   "provider": null
+  },
+  {
+   "header": "basetsd.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "basetyps.h",
+   "provider": null
+  },
+  {
+   "header": "batclass.h",
+   "provider": null
+  },
+  {
+   "header": "bcrypt.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "bdaiface.h",
+   "provider": null
+  },
+  {
+   "header": "bdaiface_enums.h",
+   "provider": null
+  },
+  {
+   "header": "bdamedia.h",
+   "provider": null
+  },
+  {
+   "header": "bdatypes.h",
+   "provider": null
+  },
+  {
+   "header": "bemapiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "bh.h",
+   "provider": null
+  },
+  {
+   "header": "bidispl.h",
+   "provider": null
+  },
+  {
+   "header": "bits.h",
+   "provider": null
+  },
+  {
+   "header": "bits1_5.h",
+   "provider": null
+  },
+  {
+   "header": "bits2_0.h",
+   "provider": null
+  },
+  {
+   "header": "bitscfg.h",
+   "provider": null
+  },
+  {
+   "header": "bitsmsg.h",
+   "provider": null
+  },
+  {
+   "header": "blberr.h",
+   "provider": null
+  },
+  {
+   "header": "bluetoothapis.h",
+   "provider": null
+  },
+  {
+   "header": "bthdef.h",
+   "provider": null
+  },
+  {
+   "header": "bthsdpdef.h",
+   "provider": null
+  },
+  {
+   "header": "bugcodes.h",
+   "provider": null
+  },
+  {
+   "header": "callobj.h",
+   "provider": null
+  },
+  {
+   "header": "cardmod.h",
+   "provider": null
+  },
+  {
+   "header": "casetup.h",
+   "provider": null
+  },
+  {
+   "header": "cchannel.h",
+   "provider": null
+  },
+  {
+   "header": "cderr.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "cdoex.h",
+   "provider": null
+  },
+  {
+   "header": "cdoexerr.h",
+   "provider": null
+  },
+  {
+   "header": "cdoexm.h",
+   "provider": null
+  },
+  {
+   "header": "cdoexstr.h",
+   "provider": null
+  },
+  {
+   "header": "cdonts.h",
+   "provider": null
+  },
+  {
+   "header": "cdosys.h",
+   "provider": null
+  },
+  {
+   "header": "cdosyserr.h",
+   "provider": null
+  },
+  {
+   "header": "cdosysstr.h",
+   "provider": null
+  },
+  {
+   "header": "celib.h",
+   "provider": null
+  },
+  {
+   "header": "certadm.h",
+   "provider": null
+  },
+  {
+   "header": "certbase.h",
+   "provider": null
+  },
+  {
+   "header": "certbcli.h",
+   "provider": null
+  },
+  {
+   "header": "certcli.h",
+   "provider": null
+  },
+  {
+   "header": "certenc.h",
+   "provider": null
+  },
+  {
+   "header": "certenroll.h",
+   "provider": null
+  },
+  {
+   "header": "certexit.h",
+   "provider": null
+  },
+  {
+   "header": "certif.h",
+   "provider": null
+  },
+  {
+   "header": "certmod.h",
+   "provider": null
+  },
+  {
+   "header": "certpol.h",
+   "provider": null
+  },
+  {
+   "header": "certreqd.h",
+   "provider": null
+  },
+  {
+   "header": "certsrv.h",
+   "provider": null
+  },
+  {
+   "header": "certview.h",
+   "provider": null
+  },
+  {
+   "header": "cfg.h",
+   "provider": null
+  },
+  {
+   "header": "cfgmgr32.h",
+   "provider": null
+  },
+  {
+   "header": "cguid.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "chanmgr.h",
+   "provider": null
+  },
+  {
+   "header": "cierror.h",
+   "provider": null
+  },
+  {
+   "header": "clfs.h",
+   "provider": null
+  },
+  {
+   "header": "clfsmgmt.h",
+   "provider": null
+  },
+  {
+   "header": "clfsmgmtw32.h",
+   "provider": null
+  },
+  {
+   "header": "clfsw32.h",
+   "provider": null
+  },
+  {
+   "header": "cluadmex.h",
+   "provider": null
+  },
+  {
+   "header": "clusapi.h",
+   "provider": null
+  },
+  {
+   "header": "cluscfgguids.h",
+   "provider": null
+  },
+  {
+   "header": "cluscfgserver.h",
+   "provider": null
+  },
+  {
+   "header": "cluscfgwizard.h",
+   "provider": null
+  },
+  {
+   "header": "cmdtree.h",
+   "provider": null
+  },
+  {
+   "header": "cmnquery.h",
+   "provider": null
+  },
+  {
+   "header": "codecapi.h",
+   "provider": null
+  },
+  {
+   "header": "colordlg.h",
+   "provider": null
+  },
+  {
+   "header": "comadmin.h",
+   "provider": null
+  },
+  {
+   "header": "combaseapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "comcat.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "comdef.h",
+   "provider": null
+  },
+  {
+   "header": "comdefsp.h",
+   "provider": null
+  },
+  {
+   "header": "comip.h",
+   "provider": null
+  },
+  {
+   "header": "comlite.h",
+   "provider": null
+  },
+  {
+   "header": "commapi.h",
+   "provider": null
+  },
+  {
+   "header": "commctrl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "commdlg.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "commoncontrols.h",
+   "provider": null
+  },
+  {
+   "header": "complex.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "compobj.h",
+   "provider": null
+  },
+  {
+   "header": "compressapi.h",
+   "provider": null
+  },
+  {
+   "header": "compstui.h",
+   "provider": null
+  },
+  {
+   "header": "comsvcs.h",
+   "provider": null
+  },
+  {
+   "header": "comutil.h",
+   "provider": null
+  },
+  {
+   "header": "concurrencysal.h",
+   "provider": null
+  },
+  {
+   "header": "confpriv.h",
+   "provider": null
+  },
+  {
+   "header": "conio.h",
+   "provider": null
+  },
+  {
+   "header": "control.h",
+   "provider": null
+  },
+  {
+   "header": "cor.h",
+   "provider": null
+  },
+  {
+   "header": "corecrt.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "corecrt_startup.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "corecrt_wstdlib.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "corerror.h",
+   "provider": null
+  },
+  {
+   "header": "corhdr.h",
+   "provider": null
+  },
+  {
+   "header": "correg.h",
+   "provider": null
+  },
+  {
+   "header": "cpl.h",
+   "provider": null
+  },
+  {
+   "header": "cplext.h",
+   "provider": null
+  },
+  {
+   "header": "credssp.h",
+   "provider": null
+  },
+  {
+   "header": "crtdbg.h",
+   "provider": null
+  },
+  {
+   "header": "crtdefs.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "cryptuiapi.h",
+   "provider": null
+  },
+  {
+   "header": "cryptxml.h",
+   "provider": null
+  },
+  {
+   "header": "cscapi.h",
+   "provider": null
+  },
+  {
+   "header": "cscobj.h",
+   "provider": null
+  },
+  {
+   "header": "ctfutb.h",
+   "provider": null
+  },
+  {
+   "header": "ctxtcall.h",
+   "provider": null
+  },
+  {
+   "header": "ctype.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "custcntl.h",
+   "provider": null
+  },
+  {
+   "header": "d2d1.h",
+   "provider": null
+  },
+  {
+   "header": "d2d1_1.h",
+   "provider": null
+  },
+  {
+   "header": "d2d1_1helper.h",
+   "provider": null
+  },
+  {
+   "header": "d2d1effectauthor.h",
+   "provider": null
+  },
+  {
+   "header": "d2d1effecthelpers.h",
+   "provider": null
+  },
+  {
+   "header": "d2d1effects.h",
+   "provider": null
+  },
+  {
+   "header": "d2d1helper.h",
+   "provider": null
+  },
+  {
+   "header": "d2dbasetypes.h",
+   "provider": null
+  },
+  {
+   "header": "d2derr.h",
+   "provider": null
+  },
+  {
+   "header": "d3d.h",
+   "provider": null
+  },
+  {
+   "header": "d3d10.h",
+   "provider": null
+  },
+  {
+   "header": "d3d10_1.h",
+   "provider": null
+  },
+  {
+   "header": "d3d10_1shader.h",
+   "provider": null
+  },
+  {
+   "header": "d3d10effect.h",
+   "provider": null
+  },
+  {
+   "header": "d3d10misc.h",
+   "provider": null
+  },
+  {
+   "header": "d3d10sdklayers.h",
+   "provider": null
+  },
+  {
+   "header": "d3d10shader.h",
+   "provider": null
+  },
+  {
+   "header": "d3d11.h",
+   "provider": null
+  },
+  {
+   "header": "d3d11_1.h",
+   "provider": null
+  },
+  {
+   "header": "d3d11_2.h",
+   "provider": null
+  },
+  {
+   "header": "d3d11_3.h",
+   "provider": null
+  },
+  {
+   "header": "d3d11_4.h",
+   "provider": null
+  },
+  {
+   "header": "d3d11sdklayers.h",
+   "provider": null
+  },
+  {
+   "header": "d3d11shader.h",
+   "provider": null
+  },
+  {
+   "header": "d3d8.h",
+   "provider": null
+  },
+  {
+   "header": "d3d8caps.h",
+   "provider": null
+  },
+  {
+   "header": "d3d8types.h",
+   "provider": null
+  },
+  {
+   "header": "d3d9.h",
+   "provider": null
+  },
+  {
+   "header": "d3d9caps.h",
+   "provider": null
+  },
+  {
+   "header": "d3d9types.h",
+   "provider": null
+  },
+  {
+   "header": "d3dcaps.h",
+   "provider": null
+  },
+  {
+   "header": "d3dcommon.h",
+   "provider": null
+  },
+  {
+   "header": "d3dcompiler.h",
+   "provider": null
+  },
+  {
+   "header": "d3dhal.h",
+   "provider": null
+  },
+  {
+   "header": "d3drm.h",
+   "provider": null
+  },
+  {
+   "header": "d3drmdef.h",
+   "provider": null
+  },
+  {
+   "header": "d3drmobj.h",
+   "provider": null
+  },
+  {
+   "header": "d3dtypes.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9anim.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9core.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9effect.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9math.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9mesh.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9shader.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9shape.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9tex.h",
+   "provider": null
+  },
+  {
+   "header": "d3dx9xof.h",
+   "provider": null
+  },
+  {
+   "header": "daogetrw.h",
+   "provider": null
+  },
+  {
+   "header": "datapath.h",
+   "provider": null
+  },
+  {
+   "header": "datetimeapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "davclnt.h",
+   "provider": null
+  },
+  {
+   "header": "dbdaoerr.h",
+   "provider": null
+  },
+  {
+   "header": "dbdaoid.h",
+   "provider": null
+  },
+  {
+   "header": "dbdaoint.h",
+   "provider": null
+  },
+  {
+   "header": "dbgautoattach.h",
+   "provider": null
+  },
+  {
+   "header": "dbgeng.h",
+   "provider": null
+  },
+  {
+   "header": "dbghelp.h",
+   "provider": null
+  },
+  {
+   "header": "dbgprop.h",
+   "provider": null
+  },
+  {
+   "header": "dbt.h",
+   "provider": null
+  },
+  {
+   "header": "dciddi.h",
+   "provider": null
+  },
+  {
+   "header": "dciman.h",
+   "provider": null
+  },
+  {
+   "header": "dcommon.h",
+   "provider": null
+  },
+  {
+   "header": "dcomp.h",
+   "provider": null
+  },
+  {
+   "header": "dcompanimation.h",
+   "provider": null
+  },
+  {
+   "header": "dcomptypes.h",
+   "provider": null
+  },
+  {
+   "header": "dde.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ddeml.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ddk/acpiioct.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/afilter.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/amtvuids.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/atm.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/bdasup.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/classpnp.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/csq.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/d3dhal.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/d3dhalex.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/d4drvif.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/d4iface.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/dderror.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/dmusicks.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/drivinit.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/drmk.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/dxapi.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/fltsafe.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/hidclass.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/hubbusif.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ide.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ioaccess.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/kbdmou.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/mcd.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/mce.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/miniport.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/minitape.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/mountdev.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/mountmgr.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/msports.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ndis.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ndisguid.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ndistapi.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ndiswan.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/netpnp.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntagp.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntddk.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntddpcm.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntddsnd.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntifs.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntimage.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntintsafe.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntnls.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntpoapi.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ntstrsafe.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/oprghdlr.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/parallel.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/pfhook.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/poclass.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/portcls.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/punknown.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/scsi.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/scsiscan.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/scsiwmi.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/smbus.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/srb.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/stdunk.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/storport.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/strmini.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/swenum.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/tdikrnl.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/tdistat.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/upssvc.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbbusif.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbdlib.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbdrivr.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbkern.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbprint.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbprotocoldefs.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbscan.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/usbstorioctl.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/video.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/videoagp.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/wdm.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/wdmguid.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/wmidata.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/wmilib.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/ws2san.h",
+   "provider": null
+  },
+  {
+   "header": "ddk/xfilter.h",
+   "provider": null
+  },
+  {
+   "header": "ddraw.h",
+   "provider": null
+  },
+  {
+   "header": "ddrawgdi.h",
+   "provider": null
+  },
+  {
+   "header": "ddrawi.h",
+   "provider": null
+  },
+  {
+   "header": "ddstream.h",
+   "provider": null
+  },
+  {
+   "header": "debugapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "delayimp.h",
+   "provider": null
+  },
+  {
+   "header": "devguid.h",
+   "provider": null
+  },
+  {
+   "header": "devicetopology.h",
+   "provider": null
+  },
+  {
+   "header": "devioctl.h",
+   "provider": null
+  },
+  {
+   "header": "devpkey.h",
+   "provider": null
+  },
+  {
+   "header": "devpropdef.h",
+   "provider": null
+  },
+  {
+   "header": "dhcpcsdk.h",
+   "provider": null
+  },
+  {
+   "header": "dhcpsapi.h",
+   "provider": null
+  },
+  {
+   "header": "dhcpssdk.h",
+   "provider": null
+  },
+  {
+   "header": "dhcpv6csdk.h",
+   "provider": null
+  },
+  {
+   "header": "dhtmldid.h",
+   "provider": null
+  },
+  {
+   "header": "dhtmled.h",
+   "provider": null
+  },
+  {
+   "header": "dhtmliid.h",
+   "provider": null
+  },
+  {
+   "header": "digitalv.h",
+   "provider": null
+  },
+  {
+   "header": "dimm.h",
+   "provider": null
+  },
+  {
+   "header": "dinput.h",
+   "provider": null
+  },
+  {
+   "header": "dir.h",
+   "provider": null
+  },
+  {
+   "header": "direct.h",
+   "provider": null
+  },
+  {
+   "header": "dirent.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "diskguid.h",
+   "provider": null
+  },
+  {
+   "header": "dispatch.h",
+   "provider": null
+  },
+  {
+   "header": "dispatcherqueue.h",
+   "provider": null
+  },
+  {
+   "header": "dispdib.h",
+   "provider": null
+  },
+  {
+   "header": "dispex.h",
+   "provider": null
+  },
+  {
+   "header": "dlcapi.h",
+   "provider": null
+  },
+  {
+   "header": "dlgs.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "dls1.h",
+   "provider": null
+  },
+  {
+   "header": "dls2.h",
+   "provider": null
+  },
+  {
+   "header": "dmdls.h",
+   "provider": null
+  },
+  {
+   "header": "dmemmgr.h",
+   "provider": null
+  },
+  {
+   "header": "dmerror.h",
+   "provider": null
+  },
+  {
+   "header": "dmksctrl.h",
+   "provider": null
+  },
+  {
+   "header": "dmo.h",
+   "provider": null
+  },
+  {
+   "header": "dmodshow.h",
+   "provider": null
+  },
+  {
+   "header": "dmoreg.h",
+   "provider": null
+  },
+  {
+   "header": "dmort.h",
+   "provider": null
+  },
+  {
+   "header": "dmplugin.h",
+   "provider": null
+  },
+  {
+   "header": "dmusbuff.h",
+   "provider": null
+  },
+  {
+   "header": "dmusicc.h",
+   "provider": null
+  },
+  {
+   "header": "dmusicf.h",
+   "provider": null
+  },
+  {
+   "header": "dmusici.h",
+   "provider": null
+  },
+  {
+   "header": "dmusics.h",
+   "provider": null
+  },
+  {
+   "header": "docobj.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "docobjectservice.h",
+   "provider": null
+  },
+  {
+   "header": "documenttarget.h",
+   "provider": null
+  },
+  {
+   "header": "domdid.h",
+   "provider": null
+  },
+  {
+   "header": "dos.h",
+   "provider": null
+  },
+  {
+   "header": "downloadmgr.h",
+   "provider": null
+  },
+  {
+   "header": "dpaddr.h",
+   "provider": null
+  },
+  {
+   "header": "dpapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "dpfilter.h",
+   "provider": null
+  },
+  {
+   "header": "dplay.h",
+   "provider": null
+  },
+  {
+   "header": "dplay8.h",
+   "provider": null
+  },
+  {
+   "header": "dplobby.h",
+   "provider": null
+  },
+  {
+   "header": "dplobby8.h",
+   "provider": null
+  },
+  {
+   "header": "dpnathlp.h",
+   "provider": null
+  },
+  {
+   "header": "driverspecs.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "drmexternals.h",
+   "provider": null
+  },
+  {
+   "header": "dsadmin.h",
+   "provider": null
+  },
+  {
+   "header": "dsclient.h",
+   "provider": null
+  },
+  {
+   "header": "dsconf.h",
+   "provider": null
+  },
+  {
+   "header": "dsdriver.h",
+   "provider": null
+  },
+  {
+   "header": "dsgetdc.h",
+   "provider": null
+  },
+  {
+   "header": "dshow.h",
+   "provider": null
+  },
+  {
+   "header": "dskquota.h",
+   "provider": null
+  },
+  {
+   "header": "dsound.h",
+   "provider": null
+  },
+  {
+   "header": "dsquery.h",
+   "provider": null
+  },
+  {
+   "header": "dsrole.h",
+   "provider": null
+  },
+  {
+   "header": "dssec.h",
+   "provider": null
+  },
+  {
+   "header": "dtchelp.h",
+   "provider": null
+  },
+  {
+   "header": "dvbsiparser.h",
+   "provider": null
+  },
+  {
+   "header": "dvdevcod.h",
+   "provider": null
+  },
+  {
+   "header": "dvdmedia.h",
+   "provider": null
+  },
+  {
+   "header": "dvec.h",
+   "provider": null
+  },
+  {
+   "header": "dvobj.h",
+   "provider": null
+  },
+  {
+   "header": "dwmapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "dwrite.h",
+   "provider": null
+  },
+  {
+   "header": "dwrite_1.h",
+   "provider": null
+  },
+  {
+   "header": "dwrite_2.h",
+   "provider": null
+  },
+  {
+   "header": "dwrite_3.h",
+   "provider": null
+  },
+  {
+   "header": "dxdiag.h",
+   "provider": null
+  },
+  {
+   "header": "dxerr8.h",
+   "provider": null
+  },
+  {
+   "header": "dxerr9.h",
+   "provider": null
+  },
+  {
+   "header": "dxfile.h",
+   "provider": null
+  },
+  {
+   "header": "dxgi.h",
+   "provider": null
+  },
+  {
+   "header": "dxgi1_2.h",
+   "provider": null
+  },
+  {
+   "header": "dxgi1_3.h",
+   "provider": null
+  },
+  {
+   "header": "dxgi1_4.h",
+   "provider": null
+  },
+  {
+   "header": "dxgi1_5.h",
+   "provider": null
+  },
+  {
+   "header": "dxgi1_6.h",
+   "provider": null
+  },
+  {
+   "header": "dxgicommon.h",
+   "provider": null
+  },
+  {
+   "header": "dxgidebug.h",
+   "provider": null
+  },
+  {
+   "header": "dxgiformat.h",
+   "provider": null
+  },
+  {
+   "header": "dxgitype.h",
+   "provider": null
+  },
+  {
+   "header": "dxtmpl.h",
+   "provider": null
+  },
+  {
+   "header": "dxva.h",
+   "provider": null
+  },
+  {
+   "header": "dxva2api.h",
+   "provider": null
+  },
+  {
+   "header": "dxvahd.h",
+   "provider": null
+  },
+  {
+   "header": "eapauthenticatoractiondefine.h",
+   "provider": null
+  },
+  {
+   "header": "eapauthenticatortypes.h",
+   "provider": null
+  },
+  {
+   "header": "eaphosterror.h",
+   "provider": null
+  },
+  {
+   "header": "eaphostpeerconfigapis.h",
+   "provider": null
+  },
+  {
+   "header": "eaphostpeertypes.h",
+   "provider": null
+  },
+  {
+   "header": "eapmethodauthenticatorapis.h",
+   "provider": null
+  },
+  {
+   "header": "eapmethodpeerapis.h",
+   "provider": null
+  },
+  {
+   "header": "eapmethodtypes.h",
+   "provider": null
+  },
+  {
+   "header": "eappapis.h",
+   "provider": null
+  },
+  {
+   "header": "eaptypes.h",
+   "provider": null
+  },
+  {
+   "header": "edevdefs.h",
+   "provider": null
+  },
+  {
+   "header": "eh.h",
+   "provider": null
+  },
+  {
+   "header": "ehstorapi.h",
+   "provider": null
+  },
+  {
+   "header": "elscore.h",
+   "provider": null
+  },
+  {
+   "header": "emostore.h",
+   "provider": null
+  },
+  {
+   "header": "emptyvc.h",
+   "provider": null
+  },
+  {
+   "header": "endpointvolume.h",
+   "provider": null
+  },
+  {
+   "header": "errhandlingapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "errno.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "error.h",
+   "provider": null
+  },
+  {
+   "header": "errorrep.h",
+   "provider": null
+  },
+  {
+   "header": "errors.h",
+   "provider": null
+  },
+  {
+   "header": "esent.h",
+   "provider": null
+  },
+  {
+   "header": "evcode.h",
+   "provider": null
+  },
+  {
+   "header": "evcoll.h",
+   "provider": null
+  },
+  {
+   "header": "eventsys.h",
+   "provider": null
+  },
+  {
+   "header": "evntcons.h",
+   "provider": null
+  },
+  {
+   "header": "evntprov.h",
+   "provider": null
+  },
+  {
+   "header": "evntrace.h",
+   "provider": null
+  },
+  {
+   "header": "evr.h",
+   "provider": null
+  },
+  {
+   "header": "evr9.h",
+   "provider": null
+  },
+  {
+   "header": "exchform.h",
+   "provider": null
+  },
+  {
+   "header": "excpt.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "exdisp.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "exdispid.h",
+   "provider": null
+  },
+  {
+   "header": "expandedresources.h",
+   "provider": null
+  },
+  {
+   "header": "fci.h",
+   "provider": null
+  },
+  {
+   "header": "fcntl.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "fdi.h",
+   "provider": null
+  },
+  {
+   "header": "fenv.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "fibersapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "fileapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "fileextd.h",
+   "provider": null
+  },
+  {
+   "header": "filehc.h",
+   "provider": null
+  },
+  {
+   "header": "filter.h",
+   "provider": null
+  },
+  {
+   "header": "filterr.h",
+   "provider": null
+  },
+  {
+   "header": "float.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "fltdefs.h",
+   "provider": null
+  },
+  {
+   "header": "fltuser.h",
+   "provider": null
+  },
+  {
+   "header": "fltuserstructures.h",
+   "provider": null
+  },
+  {
+   "header": "fltwinerror.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "fpieee.h",
+   "provider": null
+  },
+  {
+   "header": "fsrm.h",
+   "provider": null
+  },
+  {
+   "header": "fsrmenums.h",
+   "provider": null
+  },
+  {
+   "header": "fsrmerr.h",
+   "provider": null
+  },
+  {
+   "header": "fsrmpipeline.h",
+   "provider": null
+  },
+  {
+   "header": "fsrmquota.h",
+   "provider": null
+  },
+  {
+   "header": "fsrmreports.h",
+   "provider": null
+  },
+  {
+   "header": "fsrmscreen.h",
+   "provider": null
+  },
+  {
+   "header": "ftsiface.h",
+   "provider": null
+  },
+  {
+   "header": "ftw.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "functiondiscoveryapi.h",
+   "provider": null
+  },
+  {
+   "header": "functiondiscoverycategories.h",
+   "provider": null
+  },
+  {
+   "header": "functiondiscoveryconstraints.h",
+   "provider": null
+  },
+  {
+   "header": "functiondiscoverykeys.h",
+   "provider": null
+  },
+  {
+   "header": "functiondiscoverykeys_devpkey.h",
+   "provider": null
+  },
+  {
+   "header": "functiondiscoverynotification.h",
+   "provider": null
+  },
+  {
+   "header": "fusion.h",
+   "provider": null
+  },
+  {
+   "header": "fvec.h",
+   "provider": null
+  },
+  {
+   "header": "fwpmtypes.h",
+   "provider": null
+  },
+  {
+   "header": "fwpmu.h",
+   "provider": null
+  },
+  {
+   "header": "fwptypes.h",
+   "provider": null
+  },
+  {
+   "header": "gb18030.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplus.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusbase.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusbrush.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdipluscolor.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdipluscolormatrix.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdipluseffects.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusenums.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusflat.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusgpstubs.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusgraphics.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusheaders.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusimageattributes.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusimagecodec.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusimaging.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusimpl.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusinit.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdipluslinecaps.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusmatrix.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusmem.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusmetafile.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplusmetaheader.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdipluspath.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdipluspen.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdipluspixelformats.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "gdiplus/gdiplusstringformat.h",
+   "provider": null
+  },
+  {
+   "header": "gdiplus/gdiplustypes.h",
+   "provider": {
+    "package": "platform.gdiplus",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "getopt.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "gpedit.h",
+   "provider": null
+  },
+  {
+   "header": "gpio.h",
+   "provider": null
+  },
+  {
+   "header": "gpmgmt.h",
+   "provider": null
+  },
+  {
+   "header": "guiddef.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "h323priv.h",
+   "provider": null
+  },
+  {
+   "header": "handleapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "heapapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "hidclass.h",
+   "provider": null
+  },
+  {
+   "header": "hidpi.h",
+   "provider": null
+  },
+  {
+   "header": "hidsdi.h",
+   "provider": null
+  },
+  {
+   "header": "hidusage.h",
+   "provider": null
+  },
+  {
+   "header": "highlevelmonitorconfigurationapi.h",
+   "provider": null
+  },
+  {
+   "header": "hlguids.h",
+   "provider": null
+  },
+  {
+   "header": "hliface.h",
+   "provider": null
+  },
+  {
+   "header": "hlink.h",
+   "provider": null
+  },
+  {
+   "header": "hostinfo.h",
+   "provider": null
+  },
+  {
+   "header": "hstring.h",
+   "provider": null
+  },
+  {
+   "header": "htiface.h",
+   "provider": null
+  },
+  {
+   "header": "htiframe.h",
+   "provider": null
+  },
+  {
+   "header": "htmlguid.h",
+   "provider": null
+  },
+  {
+   "header": "htmlhelp.h",
+   "provider": null
+  },
+  {
+   "header": "http.h",
+   "provider": null
+  },
+  {
+   "header": "httpext.h",
+   "provider": null
+  },
+  {
+   "header": "httpfilt.h",
+   "provider": null
+  },
+  {
+   "header": "httprequestid.h",
+   "provider": null
+  },
+  {
+   "header": "hvsocket.h",
+   "provider": null
+  },
+  {
+   "header": "i_cryptasn1tls.h",
+   "provider": null
+  },
+  {
+   "header": "ia64reg.h",
+   "provider": null
+  },
+  {
+   "header": "iaccess.h",
+   "provider": null
+  },
+  {
+   "header": "iadmext.h",
+   "provider": null
+  },
+  {
+   "header": "iadmw.h",
+   "provider": null
+  },
+  {
+   "header": "iads.h",
+   "provider": null
+  },
+  {
+   "header": "icftypes.h",
+   "provider": null
+  },
+  {
+   "header": "icm.h",
+   "provider": null
+  },
+  {
+   "header": "icmpapi.h",
+   "provider": null
+  },
+  {
+   "header": "icodecapi.h",
+   "provider": null
+  },
+  {
+   "header": "icrsint.h",
+   "provider": null
+  },
+  {
+   "header": "identitycommon.h",
+   "provider": null
+  },
+  {
+   "header": "identitystore.h",
+   "provider": null
+  },
+  {
+   "header": "idf.h",
+   "provider": null
+  },
+  {
+   "header": "idispids.h",
+   "provider": null
+  },
+  {
+   "header": "iedial.h",
+   "provider": null
+  },
+  {
+   "header": "ieeefp.h",
+   "provider": null
+  },
+  {
+   "header": "ieverp.h",
+   "provider": null
+  },
+  {
+   "header": "ifdef.h",
+   "provider": null
+  },
+  {
+   "header": "iiis.h",
+   "provider": null
+  },
+  {
+   "header": "iiisext.h",
+   "provider": null
+  },
+  {
+   "header": "iimgctx.h",
+   "provider": null
+  },
+  {
+   "header": "iiscnfg.h",
+   "provider": null
+  },
+  {
+   "header": "iisrsta.h",
+   "provider": null
+  },
+  {
+   "header": "iketypes.h",
+   "provider": null
+  },
+  {
+   "header": "imagehlp.h",
+   "provider": null
+  },
+  {
+   "header": "ime.h",
+   "provider": null
+  },
+  {
+   "header": "imessage.h",
+   "provider": null
+  },
+  {
+   "header": "imm.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "in6addr.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "inaddr.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "indexsrv.h",
+   "provider": null
+  },
+  {
+   "header": "inetreg.h",
+   "provider": null
+  },
+  {
+   "header": "inetsdk.h",
+   "provider": null
+  },
+  {
+   "header": "infstr.h",
+   "provider": null
+  },
+  {
+   "header": "initguid.h",
+   "provider": null
+  },
+  {
+   "header": "initoid.h",
+   "provider": null
+  },
+  {
+   "header": "inputscope.h",
+   "provider": null
+  },
+  {
+   "header": "inspectable.h",
+   "provider": null
+  },
+  {
+   "header": "interlockedapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "intrin.h",
+   "provider": null
+  },
+  {
+   "header": "intsafe.h",
+   "provider": null
+  },
+  {
+   "header": "intshcut.h",
+   "provider": null
+  },
+  {
+   "header": "inttypes.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "invkprxy.h",
+   "provider": null
+  },
+  {
+   "header": "io.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ioapiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ioevent.h",
+   "provider": null
+  },
+  {
+   "header": "ipexport.h",
+   "provider": null
+  },
+  {
+   "header": "iphlpapi.h",
+   "provider": null
+  },
+  {
+   "header": "ipifcons.h",
+   "provider": null
+  },
+  {
+   "header": "ipinfoid.h",
+   "provider": null
+  },
+  {
+   "header": "ipmib.h",
+   "provider": null
+  },
+  {
+   "header": "ipmsp.h",
+   "provider": null
+  },
+  {
+   "header": "iprtrmib.h",
+   "provider": null
+  },
+  {
+   "header": "ipsectypes.h",
+   "provider": null
+  },
+  {
+   "header": "iptypes.h",
+   "provider": null
+  },
+  {
+   "header": "ipxconst.h",
+   "provider": null
+  },
+  {
+   "header": "ipxrip.h",
+   "provider": null
+  },
+  {
+   "header": "ipxrtdef.h",
+   "provider": null
+  },
+  {
+   "header": "ipxsap.h",
+   "provider": null
+  },
+  {
+   "header": "ipxtfflt.h",
+   "provider": null
+  },
+  {
+   "header": "iscsidsc.h",
+   "provider": null
+  },
+  {
+   "header": "isguids.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "issper16.h",
+   "provider": null
+  },
+  {
+   "header": "issperr.h",
+   "provider": null
+  },
+  {
+   "header": "isysmon.h",
+   "provider": null
+  },
+  {
+   "header": "ivec.h",
+   "provider": null
+  },
+  {
+   "header": "iwamreg.h",
+   "provider": null
+  },
+  {
+   "header": "jobapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "kcom.h",
+   "provider": null
+  },
+  {
+   "header": "knownfolders.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ks.h",
+   "provider": null
+  },
+  {
+   "header": "ksdebug.h",
+   "provider": null
+  },
+  {
+   "header": "ksguid.h",
+   "provider": null
+  },
+  {
+   "header": "ksmedia.h",
+   "provider": null
+  },
+  {
+   "header": "ksproxy.h",
+   "provider": null
+  },
+  {
+   "header": "ksuuids.h",
+   "provider": null
+  },
+  {
+   "header": "ktmtypes.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ktmw32.h",
+   "provider": null
+  },
+  {
+   "header": "kxia64.h",
+   "provider": null
+  },
+  {
+   "header": "l2cmn.h",
+   "provider": null
+  },
+  {
+   "header": "libgen.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "libloaderapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "limits.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "lm.h",
+   "provider": null
+  },
+  {
+   "header": "lmaccess.h",
+   "provider": null
+  },
+  {
+   "header": "lmalert.h",
+   "provider": null
+  },
+  {
+   "header": "lmapibuf.h",
+   "provider": null
+  },
+  {
+   "header": "lmat.h",
+   "provider": null
+  },
+  {
+   "header": "lmaudit.h",
+   "provider": null
+  },
+  {
+   "header": "lmconfig.h",
+   "provider": null
+  },
+  {
+   "header": "lmcons.h",
+   "provider": null
+  },
+  {
+   "header": "lmdfs.h",
+   "provider": null
+  },
+  {
+   "header": "lmerr.h",
+   "provider": null
+  },
+  {
+   "header": "lmerrlog.h",
+   "provider": null
+  },
+  {
+   "header": "lmjoin.h",
+   "provider": null
+  },
+  {
+   "header": "lmmsg.h",
+   "provider": null
+  },
+  {
+   "header": "lmon.h",
+   "provider": null
+  },
+  {
+   "header": "lmremutl.h",
+   "provider": null
+  },
+  {
+   "header": "lmrepl.h",
+   "provider": null
+  },
+  {
+   "header": "lmserver.h",
+   "provider": null
+  },
+  {
+   "header": "lmshare.h",
+   "provider": null
+  },
+  {
+   "header": "lmsname.h",
+   "provider": null
+  },
+  {
+   "header": "lmstats.h",
+   "provider": null
+  },
+  {
+   "header": "lmsvc.h",
+   "provider": null
+  },
+  {
+   "header": "lmuse.h",
+   "provider": null
+  },
+  {
+   "header": "lmuseflg.h",
+   "provider": null
+  },
+  {
+   "header": "lmwksta.h",
+   "provider": null
+  },
+  {
+   "header": "loadperf.h",
+   "provider": null
+  },
+  {
+   "header": "locale.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "locationapi.h",
+   "provider": null
+  },
+  {
+   "header": "lpmapi.h",
+   "provider": null
+  },
+  {
+   "header": "lzexpand.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "madcapcl.h",
+   "provider": null
+  },
+  {
+   "header": "magnification.h",
+   "provider": null
+  },
+  {
+   "header": "mailmsgprops.h",
+   "provider": null
+  },
+  {
+   "header": "malloc.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "manipulations.h",
+   "provider": null
+  },
+  {
+   "header": "mapi.h",
+   "provider": null
+  },
+  {
+   "header": "mapicode.h",
+   "provider": null
+  },
+  {
+   "header": "mapidbg.h",
+   "provider": null
+  },
+  {
+   "header": "mapidefs.h",
+   "provider": null
+  },
+  {
+   "header": "mapiform.h",
+   "provider": null
+  },
+  {
+   "header": "mapiguid.h",
+   "provider": null
+  },
+  {
+   "header": "mapihook.h",
+   "provider": null
+  },
+  {
+   "header": "mapinls.h",
+   "provider": null
+  },
+  {
+   "header": "mapioid.h",
+   "provider": null
+  },
+  {
+   "header": "mapispi.h",
+   "provider": null
+  },
+  {
+   "header": "mapitags.h",
+   "provider": null
+  },
+  {
+   "header": "mapiutil.h",
+   "provider": null
+  },
+  {
+   "header": "mapival.h",
+   "provider": null
+  },
+  {
+   "header": "mapiwin.h",
+   "provider": null
+  },
+  {
+   "header": "mapiwz.h",
+   "provider": null
+  },
+  {
+   "header": "mapix.h",
+   "provider": null
+  },
+  {
+   "header": "math.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "mbctype.h",
+   "provider": null
+  },
+  {
+   "header": "mbstring.h",
+   "provider": null
+  },
+  {
+   "header": "mciavi.h",
+   "provider": null
+  },
+  {
+   "header": "mcx.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "mdcommsg.h",
+   "provider": null
+  },
+  {
+   "header": "mddefw.h",
+   "provider": null
+  },
+  {
+   "header": "mdhcp.h",
+   "provider": null
+  },
+  {
+   "header": "mdmsg.h",
+   "provider": null
+  },
+  {
+   "header": "mediaerr.h",
+   "provider": null
+  },
+  {
+   "header": "mediaobj.h",
+   "provider": null
+  },
+  {
+   "header": "medparam.h",
+   "provider": null
+  },
+  {
+   "header": "mem.h",
+   "provider": null
+  },
+  {
+   "header": "memory.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "memoryapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "mergemod.h",
+   "provider": null
+  },
+  {
+   "header": "mfapi.h",
+   "provider": null
+  },
+  {
+   "header": "mferror.h",
+   "provider": null
+  },
+  {
+   "header": "mfidl.h",
+   "provider": null
+  },
+  {
+   "header": "mfmp2dlna.h",
+   "provider": null
+  },
+  {
+   "header": "mfobjects.h",
+   "provider": null
+  },
+  {
+   "header": "mfplay.h",
+   "provider": null
+  },
+  {
+   "header": "mfreadwrite.h",
+   "provider": null
+  },
+  {
+   "header": "mftransform.h",
+   "provider": null
+  },
+  {
+   "header": "mgm.h",
+   "provider": null
+  },
+  {
+   "header": "mgmtapi.h",
+   "provider": null
+  },
+  {
+   "header": "midles.h",
+   "provider": null
+  },
+  {
+   "header": "mimedisp.h",
+   "provider": null
+  },
+  {
+   "header": "mimeinfo.h",
+   "provider": null
+  },
+  {
+   "header": "minmax.h",
+   "provider": null
+  },
+  {
+   "header": "minwinbase.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "minwindef.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "mlang.h",
+   "provider": null
+  },
+  {
+   "header": "mmc.h",
+   "provider": null
+  },
+  {
+   "header": "mmcobj.h",
+   "provider": null
+  },
+  {
+   "header": "mmdeviceapi.h",
+   "provider": null
+  },
+  {
+   "header": "mmreg.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "mmstream.h",
+   "provider": null
+  },
+  {
+   "header": "mmsystem.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "mobsync.h",
+   "provider": null
+  },
+  {
+   "header": "moniker.h",
+   "provider": null
+  },
+  {
+   "header": "mpeg2bits.h",
+   "provider": null
+  },
+  {
+   "header": "mpeg2data.h",
+   "provider": null
+  },
+  {
+   "header": "mpeg2psiparser.h",
+   "provider": null
+  },
+  {
+   "header": "mpeg2structs.h",
+   "provider": null
+  },
+  {
+   "header": "mprapi.h",
+   "provider": null
+  },
+  {
+   "header": "mprerror.h",
+   "provider": null
+  },
+  {
+   "header": "mq.h",
+   "provider": null
+  },
+  {
+   "header": "mqmail.h",
+   "provider": null
+  },
+  {
+   "header": "mqoai.h",
+   "provider": null
+  },
+  {
+   "header": "msacm.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "msacmdlg.h",
+   "provider": null
+  },
+  {
+   "header": "msado15.h",
+   "provider": null
+  },
+  {
+   "header": "msasn1.h",
+   "provider": null
+  },
+  {
+   "header": "msber.h",
+   "provider": null
+  },
+  {
+   "header": "mscat.h",
+   "provider": null
+  },
+  {
+   "header": "mschapp.h",
+   "provider": null
+  },
+  {
+   "header": "msclus.h",
+   "provider": null
+  },
+  {
+   "header": "mscoree.h",
+   "provider": null
+  },
+  {
+   "header": "msctf.h",
+   "provider": null
+  },
+  {
+   "header": "msctfmonitorapi.h",
+   "provider": null
+  },
+  {
+   "header": "msdadc.h",
+   "provider": null
+  },
+  {
+   "header": "msdaguid.h",
+   "provider": null
+  },
+  {
+   "header": "msdaipp.h",
+   "provider": null
+  },
+  {
+   "header": "msdaipper.h",
+   "provider": null
+  },
+  {
+   "header": "msdaora.h",
+   "provider": null
+  },
+  {
+   "header": "msdaosp.h",
+   "provider": null
+  },
+  {
+   "header": "msdasc.h",
+   "provider": null
+  },
+  {
+   "header": "msdasql.h",
+   "provider": null
+  },
+  {
+   "header": "msdatsrc.h",
+   "provider": null
+  },
+  {
+   "header": "msdrm.h",
+   "provider": null
+  },
+  {
+   "header": "msdrmdefs.h",
+   "provider": null
+  },
+  {
+   "header": "msdshape.h",
+   "provider": null
+  },
+  {
+   "header": "msfs.h",
+   "provider": null
+  },
+  {
+   "header": "mshtmcid.h",
+   "provider": null
+  },
+  {
+   "header": "mshtmdid.h",
+   "provider": null
+  },
+  {
+   "header": "mshtmhst.h",
+   "provider": null
+  },
+  {
+   "header": "mshtml.h",
+   "provider": null
+  },
+  {
+   "header": "mshtmlc.h",
+   "provider": null
+  },
+  {
+   "header": "msi.h",
+   "provider": null
+  },
+  {
+   "header": "msidefs.h",
+   "provider": null
+  },
+  {
+   "header": "msimcntl.h",
+   "provider": null
+  },
+  {
+   "header": "msimcsdk.h",
+   "provider": null
+  },
+  {
+   "header": "msinkaut.h",
+   "provider": null
+  },
+  {
+   "header": "msiquery.h",
+   "provider": null
+  },
+  {
+   "header": "msoav.h",
+   "provider": null
+  },
+  {
+   "header": "msoledbsql.h",
+   "provider": null
+  },
+  {
+   "header": "msopc.h",
+   "provider": null
+  },
+  {
+   "header": "msp.h",
+   "provider": null
+  },
+  {
+   "header": "mspab.h",
+   "provider": null
+  },
+  {
+   "header": "mspaddr.h",
+   "provider": null
+  },
+  {
+   "header": "mspbase.h",
+   "provider": null
+  },
+  {
+   "header": "mspcall.h",
+   "provider": null
+  },
+  {
+   "header": "mspcoll.h",
+   "provider": null
+  },
+  {
+   "header": "mspenum.h",
+   "provider": null
+  },
+  {
+   "header": "msplog.h",
+   "provider": null
+  },
+  {
+   "header": "mspst.h",
+   "provider": null
+  },
+  {
+   "header": "mspstrm.h",
+   "provider": null
+  },
+  {
+   "header": "mspterm.h",
+   "provider": null
+  },
+  {
+   "header": "mspthrd.h",
+   "provider": null
+  },
+  {
+   "header": "msptrmac.h",
+   "provider": null
+  },
+  {
+   "header": "msptrmar.h",
+   "provider": null
+  },
+  {
+   "header": "msptrmvc.h",
+   "provider": null
+  },
+  {
+   "header": "msputils.h",
+   "provider": null
+  },
+  {
+   "header": "msrdc.h",
+   "provider": null
+  },
+  {
+   "header": "msremote.h",
+   "provider": null
+  },
+  {
+   "header": "mssip.h",
+   "provider": null
+  },
+  {
+   "header": "msstkppg.h",
+   "provider": null
+  },
+  {
+   "header": "mstask.h",
+   "provider": null
+  },
+  {
+   "header": "mstcpip.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "msterr.h",
+   "provider": null
+  },
+  {
+   "header": "mswsock.h",
+   "provider": null
+  },
+  {
+   "header": "msxml.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "msxml2.h",
+   "provider": null
+  },
+  {
+   "header": "msxml2did.h",
+   "provider": null
+  },
+  {
+   "header": "msxmldid.h",
+   "provider": null
+  },
+  {
+   "header": "mtsadmin.h",
+   "provider": null
+  },
+  {
+   "header": "mtsevents.h",
+   "provider": null
+  },
+  {
+   "header": "mtsgrp.h",
+   "provider": null
+  },
+  {
+   "header": "mtx.h",
+   "provider": null
+  },
+  {
+   "header": "mtxadmin.h",
+   "provider": null
+  },
+  {
+   "header": "mtxattr.h",
+   "provider": null
+  },
+  {
+   "header": "mtxdm.h",
+   "provider": null
+  },
+  {
+   "header": "muiload.h",
+   "provider": null
+  },
+  {
+   "header": "multimon.h",
+   "provider": null
+  },
+  {
+   "header": "multinfo.h",
+   "provider": null
+  },
+  {
+   "header": "mxdc.h",
+   "provider": null
+  },
+  {
+   "header": "namedpipeapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "namespaceapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "napcertrelyingparty.h",
+   "provider": null
+  },
+  {
+   "header": "napcommon.h",
+   "provider": null
+  },
+  {
+   "header": "napenforcementclient.h",
+   "provider": null
+  },
+  {
+   "header": "napmanagement.h",
+   "provider": null
+  },
+  {
+   "header": "napmicrosoftvendorids.h",
+   "provider": null
+  },
+  {
+   "header": "napprotocol.h",
+   "provider": null
+  },
+  {
+   "header": "napservermanagement.h",
+   "provider": null
+  },
+  {
+   "header": "napsystemhealthagent.h",
+   "provider": null
+  },
+  {
+   "header": "napsystemhealthvalidator.h",
+   "provider": null
+  },
+  {
+   "header": "naptypes.h",
+   "provider": null
+  },
+  {
+   "header": "naputil.h",
+   "provider": null
+  },
+  {
+   "header": "nb30.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ncrypt.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ndattrib.h",
+   "provider": null
+  },
+  {
+   "header": "ndfapi.h",
+   "provider": null
+  },
+  {
+   "header": "ndhelper.h",
+   "provider": null
+  },
+  {
+   "header": "ndkinfo.h",
+   "provider": null
+  },
+  {
+   "header": "ndr64types.h",
+   "provider": null
+  },
+  {
+   "header": "ndrtypes.h",
+   "provider": null
+  },
+  {
+   "header": "netcon.h",
+   "provider": null
+  },
+  {
+   "header": "neterr.h",
+   "provider": null
+  },
+  {
+   "header": "netevent.h",
+   "provider": null
+  },
+  {
+   "header": "netfw.h",
+   "provider": null
+  },
+  {
+   "header": "netioapi.h",
+   "provider": null
+  },
+  {
+   "header": "netlistmgr.h",
+   "provider": null
+  },
+  {
+   "header": "netmon.h",
+   "provider": null
+  },
+  {
+   "header": "netprov.h",
+   "provider": null
+  },
+  {
+   "header": "nettypes.h",
+   "provider": null
+  },
+  {
+   "header": "new.h",
+   "provider": null
+  },
+  {
+   "header": "newapis.h",
+   "provider": null
+  },
+  {
+   "header": "newdev.h",
+   "provider": null
+  },
+  {
+   "header": "nldef.h",
+   "provider": null
+  },
+  {
+   "header": "nmsupp.h",
+   "provider": null
+  },
+  {
+   "header": "npapi.h",
+   "provider": null
+  },
+  {
+   "header": "nsemail.h",
+   "provider": null
+  },
+  {
+   "header": "nspapi.h",
+   "provider": null
+  },
+  {
+   "header": "ntdd1394.h",
+   "provider": null
+  },
+  {
+   "header": "ntdd8042.h",
+   "provider": null
+  },
+  {
+   "header": "ntddbeep.h",
+   "provider": null
+  },
+  {
+   "header": "ntddcdrm.h",
+   "provider": null
+  },
+  {
+   "header": "ntddcdvd.h",
+   "provider": null
+  },
+  {
+   "header": "ntddchgr.h",
+   "provider": null
+  },
+  {
+   "header": "ntdddisk.h",
+   "provider": null
+  },
+  {
+   "header": "ntddft.h",
+   "provider": null
+  },
+  {
+   "header": "ntddkbd.h",
+   "provider": null
+  },
+  {
+   "header": "ntddmmc.h",
+   "provider": null
+  },
+  {
+   "header": "ntddmodm.h",
+   "provider": null
+  },
+  {
+   "header": "ntddmou.h",
+   "provider": null
+  },
+  {
+   "header": "ntddndis.h",
+   "provider": null
+  },
+  {
+   "header": "ntddpar.h",
+   "provider": null
+  },
+  {
+   "header": "ntddpsch.h",
+   "provider": null
+  },
+  {
+   "header": "ntddscsi.h",
+   "provider": null
+  },
+  {
+   "header": "ntddser.h",
+   "provider": null
+  },
+  {
+   "header": "ntddstor.h",
+   "provider": null
+  },
+  {
+   "header": "ntddtape.h",
+   "provider": null
+  },
+  {
+   "header": "ntddtdi.h",
+   "provider": null
+  },
+  {
+   "header": "ntddvdeo.h",
+   "provider": null
+  },
+  {
+   "header": "ntddvol.h",
+   "provider": null
+  },
+  {
+   "header": "ntdef.h",
+   "provider": null
+  },
+  {
+   "header": "ntdsapi.h",
+   "provider": null
+  },
+  {
+   "header": "ntdsbcli.h",
+   "provider": null
+  },
+  {
+   "header": "ntdsbmsg.h",
+   "provider": null
+  },
+  {
+   "header": "ntgdi.h",
+   "provider": null
+  },
+  {
+   "header": "ntiologc.h",
+   "provider": null
+  },
+  {
+   "header": "ntldap.h",
+   "provider": null
+  },
+  {
+   "header": "ntmsapi.h",
+   "provider": null
+  },
+  {
+   "header": "ntmsmli.h",
+   "provider": null
+  },
+  {
+   "header": "ntquery.h",
+   "provider": null
+  },
+  {
+   "header": "ntsdexts.h",
+   "provider": null
+  },
+  {
+   "header": "ntsecapi.h",
+   "provider": null
+  },
+  {
+   "header": "ntsecpkg.h",
+   "provider": null
+  },
+  {
+   "header": "ntstatus.h",
+   "provider": null
+  },
+  {
+   "header": "ntverp.h",
+   "provider": null
+  },
+  {
+   "header": "oaidl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "objbase.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "objectarray.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "objerror.h",
+   "provider": null
+  },
+  {
+   "header": "objidl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "objidlbase.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "objsafe.h",
+   "provider": null
+  },
+  {
+   "header": "objsel.h",
+   "provider": null
+  },
+  {
+   "header": "ocidl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ocmm.h",
+   "provider": null
+  },
+  {
+   "header": "odbcinst.h",
+   "provider": null
+  },
+  {
+   "header": "odbcss.h",
+   "provider": null
+  },
+  {
+   "header": "ole.h",
+   "provider": null
+  },
+  {
+   "header": "ole2.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ole2ver.h",
+   "provider": null
+  },
+  {
+   "header": "oleacc.h",
+   "provider": null
+  },
+  {
+   "header": "oleauto.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "olectl.h",
+   "provider": null
+  },
+  {
+   "header": "olectlid.h",
+   "provider": null
+  },
+  {
+   "header": "oledb.h",
+   "provider": null
+  },
+  {
+   "header": "oledbdep.h",
+   "provider": null
+  },
+  {
+   "header": "oledberr.h",
+   "provider": null
+  },
+  {
+   "header": "oledbguid.h",
+   "provider": null
+  },
+  {
+   "header": "oledlg.h",
+   "provider": null
+  },
+  {
+   "header": "oleidl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "oletx2xa.h",
+   "provider": null
+  },
+  {
+   "header": "opmapi.h",
+   "provider": null
+  },
+  {
+   "header": "optary.h",
+   "provider": null
+  },
+  {
+   "header": "p2p.h",
+   "provider": null
+  },
+  {
+   "header": "packoff.h",
+   "provider": null
+  },
+  {
+   "header": "packon.h",
+   "provider": null
+  },
+  {
+   "header": "parser.h",
+   "provider": null
+  },
+  {
+   "header": "patchapi.h",
+   "provider": null
+  },
+  {
+   "header": "patchwiz.h",
+   "provider": null
+  },
+  {
+   "header": "pathcch.h",
+   "provider": null
+  },
+  {
+   "header": "pbt.h",
+   "provider": null
+  },
+  {
+   "header": "pchannel.h",
+   "provider": null
+  },
+  {
+   "header": "pciprop.h",
+   "provider": null
+  },
+  {
+   "header": "pcrt32.h",
+   "provider": null
+  },
+  {
+   "header": "pdh.h",
+   "provider": null
+  },
+  {
+   "header": "pdhmsg.h",
+   "provider": null
+  },
+  {
+   "header": "penwin.h",
+   "provider": null
+  },
+  {
+   "header": "perflib.h",
+   "provider": null
+  },
+  {
+   "header": "perhist.h",
+   "provider": null
+  },
+  {
+   "header": "persist.h",
+   "provider": null
+  },
+  {
+   "header": "pgobootrun.h",
+   "provider": null
+  },
+  {
+   "header": "physicalmonitorenumerationapi.h",
+   "provider": null
+  },
+  {
+   "header": "pla.h",
+   "provider": null
+  },
+  {
+   "header": "pnrpdef.h",
+   "provider": null
+  },
+  {
+   "header": "pnrpns.h",
+   "provider": null
+  },
+  {
+   "header": "poclass.h",
+   "provider": null
+  },
+  {
+   "header": "polarity.h",
+   "provider": null
+  },
+  {
+   "header": "poppack.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "portabledeviceconnectapi.h",
+   "provider": null
+  },
+  {
+   "header": "portabledevicetypes.h",
+   "provider": null
+  },
+  {
+   "header": "powrprof.h",
+   "provider": null
+  },
+  {
+   "header": "prnasnot.h",
+   "provider": null
+  },
+  {
+   "header": "prntfont.h",
+   "provider": null
+  },
+  {
+   "header": "process.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "processenv.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "processthreadsapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "processtopologyapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "profile.h",
+   "provider": null
+  },
+  {
+   "header": "profileapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "profinfo.h",
+   "provider": null
+  },
+  {
+   "header": "propidl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "propkey.h",
+   "provider": null
+  },
+  {
+   "header": "propkeydef.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "propsys.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "propvarutil.h",
+   "provider": null
+  },
+  {
+   "header": "prsht.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psapi.h",
+   "provider": null
+  },
+  {
+   "header": "psdk_inc/_dbg_LOAD_IMAGE.h",
+   "provider": null
+  },
+  {
+   "header": "psdk_inc/_dbg_common.h",
+   "provider": null
+  },
+  {
+   "header": "psdk_inc/_fd_types.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/_ip_mreq1.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/_ip_types.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/_pop_BOOL.h",
+   "provider": null
+  },
+  {
+   "header": "psdk_inc/_push_BOOL.h",
+   "provider": null
+  },
+  {
+   "header": "psdk_inc/_socket_types.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/_varenum.h",
+   "provider": null
+  },
+  {
+   "header": "psdk_inc/_ws1_undef.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/_wsa_errnos.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/_wsadata.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/_xmitfile.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "psdk_inc/intrin-impl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pshpack1.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pshpack2.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pshpack4.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pshpack8.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pshpck16.h",
+   "provider": null
+  },
+  {
+   "header": "pstore.h",
+   "provider": null
+  },
+  {
+   "header": "pthread.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "pthread_compat.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pthread_signal.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pthread_time.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "pthread_unistd.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "qedit.h",
+   "provider": null
+  },
+  {
+   "header": "qmgr.h",
+   "provider": null
+  },
+  {
+   "header": "qnetwork.h",
+   "provider": null
+  },
+  {
+   "header": "qos.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "qos2.h",
+   "provider": null
+  },
+  {
+   "header": "qosname.h",
+   "provider": null
+  },
+  {
+   "header": "qospol.h",
+   "provider": null
+  },
+  {
+   "header": "qossp.h",
+   "provider": null
+  },
+  {
+   "header": "ras.h",
+   "provider": null
+  },
+  {
+   "header": "rasdlg.h",
+   "provider": null
+  },
+  {
+   "header": "raseapif.h",
+   "provider": null
+  },
+  {
+   "header": "raserror.h",
+   "provider": null
+  },
+  {
+   "header": "rassapi.h",
+   "provider": null
+  },
+  {
+   "header": "rasshost.h",
+   "provider": null
+  },
+  {
+   "header": "ratings.h",
+   "provider": null
+  },
+  {
+   "header": "rdpencomapi.h",
+   "provider": null
+  },
+  {
+   "header": "realtimeapiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "reason.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "recguids.h",
+   "provider": null
+  },
+  {
+   "header": "reconcil.h",
+   "provider": null
+  },
+  {
+   "header": "regbag.h",
+   "provider": null
+  },
+  {
+   "header": "regstr.h",
+   "provider": null
+  },
+  {
+   "header": "rend.h",
+   "provider": null
+  },
+  {
+   "header": "resapi.h",
+   "provider": null
+  },
+  {
+   "header": "restartmanager.h",
+   "provider": null
+  },
+  {
+   "header": "richedit.h",
+   "provider": null
+  },
+  {
+   "header": "richole.h",
+   "provider": null
+  },
+  {
+   "header": "rkeysvcc.h",
+   "provider": null
+  },
+  {
+   "header": "rnderr.h",
+   "provider": null
+  },
+  {
+   "header": "roapi.h",
+   "provider": null
+  },
+  {
+   "header": "routprot.h",
+   "provider": null
+  },
+  {
+   "header": "rpc.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcasync.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcdce.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcdcep.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcndr.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcnsi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcnsip.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcnterr.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcproxy.h",
+   "provider": null
+  },
+  {
+   "header": "rpcsal.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "rpcssl.h",
+   "provider": null
+  },
+  {
+   "header": "rrascfg.h",
+   "provider": null
+  },
+  {
+   "header": "rtcapi.h",
+   "provider": null
+  },
+  {
+   "header": "rtccore.h",
+   "provider": null
+  },
+  {
+   "header": "rtcerr.h",
+   "provider": null
+  },
+  {
+   "header": "rtinfo.h",
+   "provider": null
+  },
+  {
+   "header": "rtm.h",
+   "provider": null
+  },
+  {
+   "header": "rtmv2.h",
+   "provider": null
+  },
+  {
+   "header": "rtutils.h",
+   "provider": null
+  },
+  {
+   "header": "sal.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sapi.h",
+   "provider": null
+  },
+  {
+   "header": "sapi51.h",
+   "provider": null
+  },
+  {
+   "header": "sapi53.h",
+   "provider": null
+  },
+  {
+   "header": "sapi54.h",
+   "provider": null
+  },
+  {
+   "header": "sas.h",
+   "provider": null
+  },
+  {
+   "header": "sbe.h",
+   "provider": null
+  },
+  {
+   "header": "scarddat.h",
+   "provider": null
+  },
+  {
+   "header": "scarderr.h",
+   "provider": null
+  },
+  {
+   "header": "scardmgr.h",
+   "provider": null
+  },
+  {
+   "header": "scardsrv.h",
+   "provider": null
+  },
+  {
+   "header": "scardssp.h",
+   "provider": null
+  },
+  {
+   "header": "scesvc.h",
+   "provider": null
+  },
+  {
+   "header": "schannel.h",
+   "provider": null
+  },
+  {
+   "header": "sched.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "schedule.h",
+   "provider": null
+  },
+  {
+   "header": "schemadef.h",
+   "provider": null
+  },
+  {
+   "header": "schnlsp.h",
+   "provider": null
+  },
+  {
+   "header": "scode.h",
+   "provider": null
+  },
+  {
+   "header": "scrnsave.h",
+   "provider": null
+  },
+  {
+   "header": "scrptids.h",
+   "provider": null
+  },
+  {
+   "header": "sddl.h",
+   "provider": null
+  },
+  {
+   "header": "sdkddkver.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sdks/_mingw_ddk.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sdks/_mingw_directx.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sdoias.h",
+   "provider": null
+  },
+  {
+   "header": "sdpblb.h",
+   "provider": null
+  },
+  {
+   "header": "sdperr.h",
+   "provider": null
+  },
+  {
+   "header": "search.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "sec_api/conio_s.h",
+   "provider": null
+  },
+  {
+   "header": "sec_api/crtdbg_s.h",
+   "provider": null
+  },
+  {
+   "header": "sec_api/mbstring_s.h",
+   "provider": null
+  },
+  {
+   "header": "sec_api/search_s.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sec_api/stdio_s.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sec_api/stdlib_s.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sec_api/stralign_s.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sec_api/string_s.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sec_api/sys/timeb_s.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sec_api/tchar_s.h",
+   "provider": null
+  },
+  {
+   "header": "sec_api/wchar_s.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "secext.h",
+   "provider": null
+  },
+  {
+   "header": "security.h",
+   "provider": null
+  },
+  {
+   "header": "securityappcontainer.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "securitybaseapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sehmap.h",
+   "provider": null
+  },
+  {
+   "header": "semaphore.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "sens.h",
+   "provider": null
+  },
+  {
+   "header": "sensapi.h",
+   "provider": null
+  },
+  {
+   "header": "sensevts.h",
+   "provider": null
+  },
+  {
+   "header": "sensors.h",
+   "provider": null
+  },
+  {
+   "header": "sensorsapi.h",
+   "provider": null
+  },
+  {
+   "header": "servprov.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "setjmp.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "setjmpex.h",
+   "provider": null
+  },
+  {
+   "header": "setupapi.h",
+   "provider": null
+  },
+  {
+   "header": "sfc.h",
+   "provider": null
+  },
+  {
+   "header": "shappmgr.h",
+   "provider": null
+  },
+  {
+   "header": "share.h",
+   "provider": null
+  },
+  {
+   "header": "shdeprecated.h",
+   "provider": null
+  },
+  {
+   "header": "shdispid.h",
+   "provider": null
+  },
+  {
+   "header": "shellapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sherrors.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "shfolder.h",
+   "provider": null
+  },
+  {
+   "header": "shldisp.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "shlguid.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "shlobj.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "shlwapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "shobjidl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "shtypes.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "signal.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "simpdata.h",
+   "provider": null
+  },
+  {
+   "header": "simpdc.h",
+   "provider": null
+  },
+  {
+   "header": "sipbase.h",
+   "provider": null
+  },
+  {
+   "header": "sisbkup.h",
+   "provider": null
+  },
+  {
+   "header": "slerror.h",
+   "provider": null
+  },
+  {
+   "header": "slpublic.h",
+   "provider": null
+  },
+  {
+   "header": "smpab.h",
+   "provider": null
+  },
+  {
+   "header": "smpms.h",
+   "provider": null
+  },
+  {
+   "header": "smpxp.h",
+   "provider": null
+  },
+  {
+   "header": "smtpguid.h",
+   "provider": null
+  },
+  {
+   "header": "smx.h",
+   "provider": null
+  },
+  {
+   "header": "snmp.h",
+   "provider": null
+  },
+  {
+   "header": "softpub.h",
+   "provider": null
+  },
+  {
+   "header": "specstrings.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sperror.h",
+   "provider": null
+  },
+  {
+   "header": "sphelper.h",
+   "provider": null
+  },
+  {
+   "header": "sporder.h",
+   "provider": null
+  },
+  {
+   "header": "sql.h",
+   "provider": null
+  },
+  {
+   "header": "sql_1.h",
+   "provider": null
+  },
+  {
+   "header": "sqlext.h",
+   "provider": null
+  },
+  {
+   "header": "sqloledb.h",
+   "provider": null
+  },
+  {
+   "header": "sqltypes.h",
+   "provider": null
+  },
+  {
+   "header": "sqlucode.h",
+   "provider": null
+  },
+  {
+   "header": "srrestoreptapi.h",
+   "provider": null
+  },
+  {
+   "header": "srv.h",
+   "provider": null
+  },
+  {
+   "header": "sspguid.h",
+   "provider": null
+  },
+  {
+   "header": "sspi.h",
+   "provider": null
+  },
+  {
+   "header": "sspserr.h",
+   "provider": null
+  },
+  {
+   "header": "sspsidl.h",
+   "provider": null
+  },
+  {
+   "header": "stdarg.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "stddef.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "stdexcpt.h",
+   "provider": null
+  },
+  {
+   "header": "stdint.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "stdio.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "stdlib.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "sti.h",
+   "provider": null
+  },
+  {
+   "header": "stierr.h",
+   "provider": null
+  },
+  {
+   "header": "stireg.h",
+   "provider": null
+  },
+  {
+   "header": "stllock.h",
+   "provider": null
+  },
+  {
+   "header": "stm.h",
+   "provider": null
+  },
+  {
+   "header": "storage.h",
+   "provider": null
+  },
+  {
+   "header": "storduid.h",
+   "provider": null
+  },
+  {
+   "header": "storprop.h",
+   "provider": null
+  },
+  {
+   "header": "stralign.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "string.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "stringapiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "strings.h",
+   "provider": null
+  },
+  {
+   "header": "strmif.h",
+   "provider": null
+  },
+  {
+   "header": "strsafe.h",
+   "provider": null
+  },
+  {
+   "header": "structuredquerycondition.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "subauth.h",
+   "provider": null
+  },
+  {
+   "header": "subsmgr.h",
+   "provider": null
+  },
+  {
+   "header": "svcguid.h",
+   "provider": null
+  },
+  {
+   "header": "svrapi.h",
+   "provider": null
+  },
+  {
+   "header": "synchapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sys/cdefs.h",
+   "provider": null
+  },
+  {
+   "header": "sys/fcntl.h",
+   "provider": null
+  },
+  {
+   "header": "sys/file.h",
+   "provider": null
+  },
+  {
+   "header": "sys/locking.h",
+   "provider": null
+  },
+  {
+   "header": "sys/param.h",
+   "provider": null
+  },
+  {
+   "header": "sys/stat.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sys/time.h",
+   "provider": null
+  },
+  {
+   "header": "sys/timeb.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sys/types.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sys/unistd.h",
+   "provider": null
+  },
+  {
+   "header": "sys/utime.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "sysinfoapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "syslimits.h",
+   "provider": null
+  },
+  {
+   "header": "systemtopologyapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "t2embapi.h",
+   "provider": null
+  },
+  {
+   "header": "tabflicks.h",
+   "provider": null
+  },
+  {
+   "header": "tapi.h",
+   "provider": null
+  },
+  {
+   "header": "tapi3.h",
+   "provider": null
+  },
+  {
+   "header": "tapi3cc.h",
+   "provider": null
+  },
+  {
+   "header": "tapi3ds.h",
+   "provider": null
+  },
+  {
+   "header": "tapi3err.h",
+   "provider": null
+  },
+  {
+   "header": "tapi3if.h",
+   "provider": null
+  },
+  {
+   "header": "taskschd.h",
+   "provider": null
+  },
+  {
+   "header": "tbs.h",
+   "provider": null
+  },
+  {
+   "header": "tcerror.h",
+   "provider": null
+  },
+  {
+   "header": "tcguid.h",
+   "provider": null
+  },
+  {
+   "header": "tchar.h",
+   "provider": null
+  },
+  {
+   "header": "tcpestats.h",
+   "provider": null
+  },
+  {
+   "header": "tcpmib.h",
+   "provider": null
+  },
+  {
+   "header": "tdh.h",
+   "provider": null
+  },
+  {
+   "header": "tdi.h",
+   "provider": null
+  },
+  {
+   "header": "tdiinfo.h",
+   "provider": null
+  },
+  {
+   "header": "termmgr.h",
+   "provider": null
+  },
+  {
+   "header": "textserv.h",
+   "provider": null
+  },
+  {
+   "header": "textstor.h",
+   "provider": null
+  },
+  {
+   "header": "threadpoolapiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "threadpoollegacyapiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "time.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "timeprov.h",
+   "provider": null
+  },
+  {
+   "header": "timezoneapi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "tlbref.h",
+   "provider": null
+  },
+  {
+   "header": "tlhelp32.h",
+   "provider": null
+  },
+  {
+   "header": "tlogstg.h",
+   "provider": null
+  },
+  {
+   "header": "tmschema.h",
+   "provider": null
+  },
+  {
+   "header": "tnef.h",
+   "provider": null
+  },
+  {
+   "header": "tom.h",
+   "provider": null
+  },
+  {
+   "header": "tpcshrd.h",
+   "provider": null
+  },
+  {
+   "header": "traffic.h",
+   "provider": null
+  },
+  {
+   "header": "transact.h",
+   "provider": null
+  },
+  {
+   "header": "triedcid.h",
+   "provider": null
+  },
+  {
+   "header": "triediid.h",
+   "provider": null
+  },
+  {
+   "header": "triedit.h",
+   "provider": null
+  },
+  {
+   "header": "tsattrs.h",
+   "provider": null
+  },
+  {
+   "header": "tspi.h",
+   "provider": null
+  },
+  {
+   "header": "tssbx.h",
+   "provider": null
+  },
+  {
+   "header": "tsuserex.h",
+   "provider": null
+  },
+  {
+   "header": "tuner.h",
+   "provider": null
+  },
+  {
+   "header": "tvout.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "txcoord.h",
+   "provider": null
+  },
+  {
+   "header": "txctx.h",
+   "provider": null
+  },
+  {
+   "header": "txdtc.h",
+   "provider": null
+  },
+  {
+   "header": "txfw32.h",
+   "provider": null
+  },
+  {
+   "header": "typeinfo.h",
+   "provider": null
+  },
+  {
+   "header": "uastrfnc.h",
+   "provider": null
+  },
+  {
+   "header": "uchar.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "udpmib.h",
+   "provider": null
+  },
+  {
+   "header": "uianimation.h",
+   "provider": null
+  },
+  {
+   "header": "uiautomation.h",
+   "provider": null
+  },
+  {
+   "header": "uiautomationclient.h",
+   "provider": null
+  },
+  {
+   "header": "uiautomationcore.h",
+   "provider": null
+  },
+  {
+   "header": "uiautomationcoreapi.h",
+   "provider": null
+  },
+  {
+   "header": "uiviewsettingsinterop.h",
+   "provider": null
+  },
+  {
+   "header": "umx.h",
+   "provider": null
+  },
+  {
+   "header": "unistd.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "unknown.h",
+   "provider": null
+  },
+  {
+   "header": "unknwn.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "unknwnbase.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "urlhist.h",
+   "provider": null
+  },
+  {
+   "header": "urlmon.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "usb.h",
+   "provider": null
+  },
+  {
+   "header": "usb100.h",
+   "provider": null
+  },
+  {
+   "header": "usb200.h",
+   "provider": null
+  },
+  {
+   "header": "usbcamdi.h",
+   "provider": null
+  },
+  {
+   "header": "usbdi.h",
+   "provider": null
+  },
+  {
+   "header": "usbioctl.h",
+   "provider": null
+  },
+  {
+   "header": "usbiodef.h",
+   "provider": null
+  },
+  {
+   "header": "usbprint.h",
+   "provider": null
+  },
+  {
+   "header": "usbrpmif.h",
+   "provider": null
+  },
+  {
+   "header": "usbscan.h",
+   "provider": null
+  },
+  {
+   "header": "usbspec.h",
+   "provider": null
+  },
+  {
+   "header": "usbuser.h",
+   "provider": null
+  },
+  {
+   "header": "userenv.h",
+   "provider": null
+  },
+  {
+   "header": "usp10.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "utilapiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "utime.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "uuids.h",
+   "provider": null
+  },
+  {
+   "header": "uxtheme.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "vadefs.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "varargs.h",
+   "provider": null
+  },
+  {
+   "header": "vcr.h",
+   "provider": null
+  },
+  {
+   "header": "vdmdbg.h",
+   "provider": null
+  },
+  {
+   "header": "vds.h",
+   "provider": null
+  },
+  {
+   "header": "vdslun.h",
+   "provider": null
+  },
+  {
+   "header": "versionhelpers.h",
+   "provider": null
+  },
+  {
+   "header": "vfw.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "vfwmsgs.h",
+   "provider": null
+  },
+  {
+   "header": "virtdisk.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "vmr9.h",
+   "provider": null
+  },
+  {
+   "header": "vsadmin.h",
+   "provider": null
+  },
+  {
+   "header": "vsbackup.h",
+   "provider": null
+  },
+  {
+   "header": "vsmgmt.h",
+   "provider": null
+  },
+  {
+   "header": "vsprov.h",
+   "provider": null
+  },
+  {
+   "header": "vss.h",
+   "provider": null
+  },
+  {
+   "header": "vsstyle.h",
+   "provider": null
+  },
+  {
+   "header": "vssym32.h",
+   "provider": null
+  },
+  {
+   "header": "vswriter.h",
+   "provider": null
+  },
+  {
+   "header": "w32api.h",
+   "provider": null
+  },
+  {
+   "header": "wab.h",
+   "provider": null
+  },
+  {
+   "header": "wabapi.h",
+   "provider": null
+  },
+  {
+   "header": "wabcode.h",
+   "provider": null
+  },
+  {
+   "header": "wabdefs.h",
+   "provider": null
+  },
+  {
+   "header": "wabiab.h",
+   "provider": null
+  },
+  {
+   "header": "wabmem.h",
+   "provider": null
+  },
+  {
+   "header": "wabnot.h",
+   "provider": null
+  },
+  {
+   "header": "wabtags.h",
+   "provider": null
+  },
+  {
+   "header": "wabutil.h",
+   "provider": null
+  },
+  {
+   "header": "wbemads.h",
+   "provider": null
+  },
+  {
+   "header": "wbemcli.h",
+   "provider": null
+  },
+  {
+   "header": "wbemdisp.h",
+   "provider": null
+  },
+  {
+   "header": "wbemidl.h",
+   "provider": null
+  },
+  {
+   "header": "wbemprov.h",
+   "provider": null
+  },
+  {
+   "header": "wbemtran.h",
+   "provider": null
+  },
+  {
+   "header": "wchar.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "wcmconfig.h",
+   "provider": null
+  },
+  {
+   "header": "wcsplugin.h",
+   "provider": null
+  },
+  {
+   "header": "wct.h",
+   "provider": null
+  },
+  {
+   "header": "wctype.h",
+   "provider": {
+    "package": "platform.posix",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "wdsbp.h",
+   "provider": null
+  },
+  {
+   "header": "wdsclientapi.h",
+   "provider": null
+  },
+  {
+   "header": "wdspxe.h",
+   "provider": null
+  },
+  {
+   "header": "wdstci.h",
+   "provider": null
+  },
+  {
+   "header": "wdstpdi.h",
+   "provider": null
+  },
+  {
+   "header": "wdstptmgmt.h",
+   "provider": null
+  },
+  {
+   "header": "werapi.h",
+   "provider": null
+  },
+  {
+   "header": "wfext.h",
+   "provider": null
+  },
+  {
+   "header": "wia.h",
+   "provider": null
+  },
+  {
+   "header": "wiadef.h",
+   "provider": null
+  },
+  {
+   "header": "wiadevd.h",
+   "provider": null
+  },
+  {
+   "header": "wiavideo.h",
+   "provider": null
+  },
+  {
+   "header": "winable.h",
+   "provider": null
+  },
+  {
+   "header": "winapifamily.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winbase.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winber.h",
+   "provider": null
+  },
+  {
+   "header": "wincodec.h",
+   "provider": null
+  },
+  {
+   "header": "wincon.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "wincred.h",
+   "provider": null
+  },
+  {
+   "header": "wincrypt.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winddi.h",
+   "provider": null
+  },
+  {
+   "header": "winddiui.h",
+   "provider": null
+  },
+  {
+   "header": "windef.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "windns.h",
+   "provider": null
+  },
+  {
+   "header": "windot11.h",
+   "provider": null
+  },
+  {
+   "header": "windows.foundation.h",
+   "provider": null
+  },
+  {
+   "header": "windows.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "windows.security.cryptography.h",
+   "provider": null
+  },
+  {
+   "header": "windows.storage.h",
+   "provider": null
+  },
+  {
+   "header": "windows.storage.streams.h",
+   "provider": null
+  },
+  {
+   "header": "windows.system.h",
+   "provider": null
+  },
+  {
+   "header": "windows.system.threading.h",
+   "provider": null
+  },
+  {
+   "header": "windowsx.h",
+   "provider": null
+  },
+  {
+   "header": "winefs.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winerror.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winevt.h",
+   "provider": null
+  },
+  {
+   "header": "wingdi.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winhttp.h",
+   "provider": {
+    "package": "platform.winhttp",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "wininet.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "winineti.h",
+   "provider": null
+  },
+  {
+   "header": "winioctl.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winldap.h",
+   "provider": null
+  },
+  {
+   "header": "winnetwk.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winnls.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winnls32.h",
+   "provider": null
+  },
+  {
+   "header": "winnt.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winperf.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winreg.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winresrc.h",
+   "provider": null
+  },
+  {
+   "header": "winsafer.h",
+   "provider": null
+  },
+  {
+   "header": "winsatcominterfacei.h",
+   "provider": null
+  },
+  {
+   "header": "winscard.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winsdkver.h",
+   "provider": null
+  },
+  {
+   "header": "winsmcrd.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winsnmp.h",
+   "provider": null
+  },
+  {
+   "header": "winsock.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winsock2.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "winsplp.h",
+   "provider": null
+  },
+  {
+   "header": "winspool.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winstring.h",
+   "provider": null
+  },
+  {
+   "header": "winsvc.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winsxs.h",
+   "provider": null
+  },
+  {
+   "header": "winsync.h",
+   "provider": null
+  },
+  {
+   "header": "winternl.h",
+   "provider": null
+  },
+  {
+   "header": "wintrust.h",
+   "provider": null
+  },
+  {
+   "header": "winusb.h",
+   "provider": null
+  },
+  {
+   "header": "winusbio.h",
+   "provider": null
+  },
+  {
+   "header": "winuser.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winver.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "winwlx.h",
+   "provider": null
+  },
+  {
+   "header": "wlanapi.h",
+   "provider": null
+  },
+  {
+   "header": "wlanihvtypes.h",
+   "provider": null
+  },
+  {
+   "header": "wlantypes.h",
+   "provider": null
+  },
+  {
+   "header": "wmcodecdsp.h",
+   "provider": null
+  },
+  {
+   "header": "wmcontainer.h",
+   "provider": null
+  },
+  {
+   "header": "wmdrmsdk.h",
+   "provider": null
+  },
+  {
+   "header": "wmiatlprov.h",
+   "provider": null
+  },
+  {
+   "header": "wmistr.h",
+   "provider": null
+  },
+  {
+   "header": "wmiutils.h",
+   "provider": null
+  },
+  {
+   "header": "wmsbuffer.h",
+   "provider": null
+  },
+  {
+   "header": "wmsdkidl.h",
+   "provider": null
+  },
+  {
+   "header": "wnnc.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "wow64apiset.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "wownt16.h",
+   "provider": null
+  },
+  {
+   "header": "wownt32.h",
+   "provider": null
+  },
+  {
+   "header": "wpapi.h",
+   "provider": null
+  },
+  {
+   "header": "wpapimsg.h",
+   "provider": null
+  },
+  {
+   "header": "wpcapi.h",
+   "provider": null
+  },
+  {
+   "header": "wpcevent.h",
+   "provider": null
+  },
+  {
+   "header": "wpcrsmsg.h",
+   "provider": null
+  },
+  {
+   "header": "wpftpmsg.h",
+   "provider": null
+  },
+  {
+   "header": "wppstmsg.h",
+   "provider": null
+  },
+  {
+   "header": "wpspihlp.h",
+   "provider": null
+  },
+  {
+   "header": "wptypes.h",
+   "provider": null
+  },
+  {
+   "header": "wpwizmsg.h",
+   "provider": null
+  },
+  {
+   "header": "wrl.h",
+   "provider": null
+  },
+  {
+   "header": "wrl/client.h",
+   "provider": null
+  },
+  {
+   "header": "wrl/internal.h",
+   "provider": null
+  },
+  {
+   "header": "wrl/module.h",
+   "provider": null
+  },
+  {
+   "header": "wrl/wrappers/corewrappers.h",
+   "provider": null
+  },
+  {
+   "header": "ws2atm.h",
+   "provider": null
+  },
+  {
+   "header": "ws2bth.h",
+   "provider": null
+  },
+  {
+   "header": "ws2def.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "ws2dnet.h",
+   "provider": null
+  },
+  {
+   "header": "ws2ipdef.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "ws2spi.h",
+   "provider": null
+  },
+  {
+   "header": "ws2tcpip.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "wsdapi.h",
+   "provider": null
+  },
+  {
+   "header": "wsdattachment.h",
+   "provider": null
+  },
+  {
+   "header": "wsdbase.h",
+   "provider": null
+  },
+  {
+   "header": "wsdclient.h",
+   "provider": null
+  },
+  {
+   "header": "wsddisco.h",
+   "provider": null
+  },
+  {
+   "header": "wsdhost.h",
+   "provider": null
+  },
+  {
+   "header": "wsdtypes.h",
+   "provider": null
+  },
+  {
+   "header": "wsdutil.h",
+   "provider": null
+  },
+  {
+   "header": "wsdxml.h",
+   "provider": null
+  },
+  {
+   "header": "wsdxmldom.h",
+   "provider": null
+  },
+  {
+   "header": "wshisotp.h",
+   "provider": null
+  },
+  {
+   "header": "wsipv6ok.h",
+   "provider": null
+  },
+  {
+   "header": "wsipx.h",
+   "provider": null
+  },
+  {
+   "header": "wslapi.h",
+   "provider": null
+  },
+  {
+   "header": "wsman.h",
+   "provider": null
+  },
+  {
+   "header": "wsmandisp.h",
+   "provider": null
+  },
+  {
+   "header": "wsnetbs.h",
+   "provider": null
+  },
+  {
+   "header": "wsnwlink.h",
+   "provider": null
+  },
+  {
+   "header": "wspiapi.h",
+   "provider": null
+  },
+  {
+   "header": "wsrm.h",
+   "provider": null
+  },
+  {
+   "header": "wsvns.h",
+   "provider": null
+  },
+  {
+   "header": "wtsapi32.h",
+   "provider": null
+  },
+  {
+   "header": "wtypes.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "direct"
+   }
+  },
+  {
+   "header": "wtypesbase.h",
+   "provider": {
+    "package": "platform.windows",
+    "how": "transitive"
+   }
+  },
+  {
+   "header": "xa.h",
+   "provider": null
+  },
+  {
+   "header": "xcmc.h",
+   "provider": null
+  },
+  {
+   "header": "xcmcext.h",
+   "provider": null
+  },
+  {
+   "header": "xcmcmsx2.h",
+   "provider": null
+  },
+  {
+   "header": "xcmcmsxt.h",
+   "provider": null
+  },
+  {
+   "header": "xenroll.h",
+   "provider": null
+  },
+  {
+   "header": "xinput.h",
+   "provider": null
+  },
+  {
+   "header": "xlocinfo.h",
+   "provider": null
+  },
+  {
+   "header": "xmath.h",
+   "provider": null
+  },
+  {
+   "header": "xmldomdid.h",
+   "provider": null
+  },
+  {
+   "header": "xmldsodid.h",
+   "provider": null
+  },
+  {
+   "header": "xmllite.h",
+   "provider": null
+  },
+  {
+   "header": "xmltrnsf.h",
+   "provider": null
+  },
+  {
+   "header": "xolehlp.h",
+   "provider": null
+  },
+  {
+   "header": "xpsdigitalsignature.h",
+   "provider": null
+  },
+  {
+   "header": "xpsobjectmodel.h",
+   "provider": null
+  },
+  {
+   "header": "xpsobjectmodel_1.h",
+   "provider": null
+  },
+  {
+   "header": "xpsprint.h",
+   "provider": null
+  },
+  {
+   "header": "xpsrassvc.h",
+   "provider": null
+  },
+  {
+   "header": "ymath.h",
+   "provider": null
+  },
+  {
+   "header": "yvals.h",
+   "provider": null
+  },
+  {
+   "header": "zmouse.h",
+   "provider": null
+  }
+ ]
+}

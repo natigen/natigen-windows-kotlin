@@ -1,2 +1,7 @@
+.build/
+.gradle/
+**/build/
+.kotlin/
+**/__pycache__/
 /.natigen-work/
 __pycache__/
