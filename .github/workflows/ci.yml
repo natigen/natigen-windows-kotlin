@@ -23,6 +23,50 @@ jobs:
         run: ci/generate.sh
       - name: Check for drift
         run: git diff --exit-code .github/workflows
+  native:
+    name: Generate, cinterop and link mingwX64
+    runs-on: ubuntu-24.04
+    env:
+      LLVM_INCLUDE_DIR: /usr/lib/llvm-18/include
+      LIBCLANG_PATH: /usr/lib/llvm-18/lib
+      LD_LIBRARY_PATH: /usr/lib/llvm-18/lib
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          repository: natigen/natigen-kotlin
+          ref: bc85eb87e162cdfcb2d33fae6b01605c093330f1
+          path: natigen-kotlin
+          persist-credentials: false
+      - name: Install libclang and llvm-objdump 18
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends libclang-18-dev llvm-18
+      - uses: jdx/mise-action@v2
+      - name: Build natigen-kotlin
+        run: cd natigen-kotlin && mise trust && mise install && mise x -- gradle :cli:linkReleaseExecutableLinuxX64 --console=plain
+      - name: Fetch the Kotlin/Native MinGW-w64 sysroot
+        run: echo 'fun main() {}' > $RUNNER_TEMP/fetch.kt && mise x -- $HOME/.konan/kotlin-native-prebuilt-linux-x86_64-2.5.0/bin/kotlinc-native -target mingw_x64 $RUNNER_TEMP/fetch.kt -o $RUNNER_TEMP/fetch
+      - name: Generate definitions and link sample.exe
+        run: mise x -- gradle :sample:linkReleaseExecutableMingwX64 -PnatigenKotlin=$PWD/natigen-kotlin/cli/build/bin/linuxX64/releaseExecutable/natigen.kexe --console=plain
+      - name: Check PE imports
+        run: python3 tools/verify_imports.py sample/build/bin/mingwX64/releaseExecutable/sample.exe --objdump /usr/lib/llvm-18/bin/llvm-objdump
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sample-mingwX64
+          path: sample/build/bin/mingwX64/releaseExecutable/sample.exe
+          if-no-files-found: error
+  runtime:
+    name: Run sample.exe on Windows x64
+    needs: native
+    runs-on: windows-2025
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          name: sample-mingwX64
+      - name: Run
+        run: ./sample.exe
+        shell: pwsh
   tools:
     name: Inventory and generator tools
     runs-on: ubuntu-24.04

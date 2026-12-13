@@ -2,7 +2,7 @@
 
 Kotlin/Native bindings generated from Microsoft's Win32 C headers using [Natigen](https://github.com/natigen/natigen-cli) and its [Kotlin backend](https://github.com/natigen/natigen-kotlin).
 
-**Status:** bootstrap. No generated package or Windows runtime support has been verified yet.
+**Status:** bootstrap. Ten generated modules cross-compile and link for `mingwX64`; CI runs the linked sample on a Windows x64 runner. No package is published yet.
 
 The first target is Kotlin/Native `mingwX64`. The first module is a small Kernel32 slice, beginning with uptime via `GetTickCount64`. Broader Win32 coverage will be added in verified modules. This repository is not the Windows SDK and does not redistribute Microsoft SDK headers, import libraries, metadata, or binaries.
 
@@ -16,13 +16,36 @@ This pilot follows natigen-macos-kotlin's T1. It generates only Win32 C headers 
 | --- | --- | --- | --- | --- |
 | `toolhelp` | `tlhelp32.h` | kernel32 | natigen-kotlin Windows target + cinterop | generated, cinterop, compiled, linked; PE imports verified |
 | `psapi` | `psapi.h` (`PSAPI_VERSION=2`, `K32*` exports) | kernel32 | natigen-kotlin Windows target + cinterop | generated, cinterop, compiled, linked; PE imports verified |
-| `sample` | consumer | | `platform.windows` + both modules | `sample.exe` (PE32+ x86-64) links; **runtime not exercised** (no Windows host) |
+| `sample` | consumer | | `platform.windows` + all modules | `sample.exe` (PE32+ x86-64) links; run on Windows x64 by the CI `runtime` job |
 
-The generator is the Windows target in [natigen-kotlin#9](https://github.com/natigen/natigen-kotlin/pull/9), not yet merged. A `platforms.windows` request is parsed for `x86_64-w64-mingw32` against Kotlin/Native's own MinGW-w64 sysroot (`~/.konan/dependencies/msys2-mingw-w64-x86_64-*`), the same headers cinterop compiles against. `natigen-cli` is still a scaffold, so `tools/generate_module.py` calls `natigen-kotlin --worker` directly with a contract-version-1 request.
+The generator is the Windows target from [natigen-kotlin#9](https://github.com/natigen/natigen-kotlin/pull/9), merged as `bc85eb8`. A `platforms.windows` request is parsed for `x86_64-w64-mingw32` against Kotlin/Native's own MinGW-w64 sysroot (`~/.konan/dependencies/msys2-mingw-w64-x86_64-*`), the same headers cinterop compiles against. `natigen-cli` is still a scaffold, so `tools/generate_module.py` calls `natigen-kotlin --worker` directly with a contract-version-1 request.
+
+## Batch 2: system services
+
+The suggested core Kernel32 headers (`processthreadsapi.h`, `synchapi.h`, `fileapi.h`, `handleapi.h`, `errhandlingapi.h`, `sysinfoapi.h`, `memoryapi.h`, `libloaderapi.h`, `winreg.h`, `shellapi.h`) are **not** generated: `windows.h` already reaches them, so Kotlin/Native's `platform.windows` provides them (see the inventory). Generating them again would duplicate `platform.windows` declarations. Batch 2 instead covers commonly used Win32 headers that Kotlin/Native does not ship:
+
+| Module | Header | Import library | Sample call |
+| --- | --- | --- | --- |
+| `iphlpapi` | `iphlpapi.h` (after `winsock2.h`) | iphlpapi | `GetNumberOfInterfaces` |
+| `wtsapi` | `wtsapi32.h` | wtsapi32 | `WTSQuerySessionInformationW`, `WTSFreeMemory` |
+| `userenv` | `userenv.h` | userenv | `GetProfilesDirectoryW` |
+| `powrprof` | `powrprof.h` | powrprof | `GetPwrCapabilities` |
+| `pdh` | `pdh.h` | pdh | `PdhOpenQueryW`, `PdhCloseQuery` |
+| `sddl` | `sddl.h` | advapi32 | `ConvertStringSidToSidW`, `ConvertSidToStringSidW` |
+| `aclapi` | `aclapi.h` | advapi32 | `GetNamedSecurityInfoW` |
+| `winevt` | `winevt.h` | wevtapi | `EvtOpenChannelEnum`, `EvtClose` |
+
+Every module is generated deterministically (`--check`), passes cinterop for `mingw_x64`, compiles, and is linked into `sample.exe`; `tools/verify_imports.py` checks each sample call in the PE import table. Each module's import library comes from `tools/modules.json` and is added to the definition as `linkerOpts` by `tools/generate_module.py`, because the natigen request schema has no linker options yet and cinterop ignores linker options on its command line.
+
+Probed and not included:
+
+- `dbghelp.h`, `lm.h`: thin wrappers that only include other headers, so the generated `headerFilter` (the requested header only) yields an empty binding. They need the generator to accept several filtered headers.
+- `pathcch.h`: generates and passes cinterop, but MinGW-w64 7.0.0 has no `pathcch` import library, so nothing would link.
+- `setupapi.h`, `winternl.h`, `versionhelpers.h`, `avrt.h`, `ntsecapi.h`: generate and pass cinterop; left for a later batch. `winternl.h` is mostly undocumented NT internals, and `versionhelpers.h` is static inline functions that Kotlin cannot call without a C shim.
 
 ### Reproduce locally
 
-You need Kotlin/Native 2.5.0 with its MinGW-w64 sysroot (any mingwX64 build downloads it), Python 3, and the `mise` tools. Build natigen-kotlin from the PR branch first; its binary is `cli/build/bin/macosArm64/debugExecutable/natigen.kexe`.
+You need Kotlin/Native 2.5.0 with its MinGW-w64 sysroot (any mingwX64 build downloads it), Python 3, and the `mise` tools. Build natigen-kotlin from `main` (`gradle :cli:linkDebugExecutableMacosArm64`) first; its binary is `cli/build/bin/macosArm64/debugExecutable/natigen.kexe`.
 
 ```sh
 mise install
@@ -32,7 +55,7 @@ python3 tools/generate_module.py --module toolhelp --natigen-kotlin /path/to/nat
 python3 -m unittest discover -s tools -p 'test_*.py' -v
 ```
 
-Each build regenerates the definition with `--check` (two runs, byte-identical). Generated definitions and KLIBs stay in `build/`. The `sample.exe` prints `PASS: Toolhelp found process ...; PSAPI working set ... bytes` when run on Windows x64, which has not been done yet.
+Each build regenerates the definition with `--check` (two runs, byte-identical). Generated definitions and KLIBs stay in `build/`. On Windows x64, `sample.exe` prints `PASS: Toolhelp found process ...` and `PASS: IP Helper ... interfaces; ...`, and exits nonzero if any call fails.
 
 ### Inventory
 
@@ -47,8 +70,10 @@ The snapshot covers MinGW-w64 7.0.0 (Kotlin/Native 2.5.0 `msys2-mingw-w64-x86_64
 
 - Headers are MinGW-w64's, not the Microsoft Windows SDK. Kotlin/Native links `mingwX64` against MinGW-w64 import libraries, so these match the linker. APIs newer than MinGW-w64 7.0.0 are absent. The generation experiment from #1 (see below) explores the MSVC/Microsoft SDK route separately.
 - x86_64 only. Kotlin/Native has no Windows ARM64 target.
-- No runtime acceptance: there is no Windows host or CI runner here, and Wine is not installed. Linking and the PE import table are the only evidence.
-- CI runs the tool unit tests and checks for workflow drift only. Native generation needs the unmerged natigen-kotlin Windows target and a K/N MinGW sysroot, so it stays local for now.
+- Runtime acceptance is one smoke call per module, in CI on a GitHub-hosted `windows-2025` runner. There are no behavioral tests beyond those calls.
+- CI builds natigen-kotlin (pinned revision) on `ubuntu-24.04`, generates every definition, runs cinterop, links `sample.exe` for `mingwX64`, checks its PE imports, and runs it on Windows. It also runs the tool unit tests and the workflow drift check.
+- Import libraries are added as `linkerOpts` by `tools/generate_module.py`, not by natigen (no `linker_opts` in the request schema yet).
+- The generator filters each definition to one header, so umbrella headers (`dbghelp.h`, `lm.h`) cannot be bound yet.
 - No WinMD/WinRT and no COM classes. Unicode `W` entry points are used (`-DUNICODE`).
 ## Generation experiment
 

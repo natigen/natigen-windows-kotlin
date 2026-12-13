@@ -83,7 +83,24 @@ def generate(module, natigen_kotlin, sysroot):
     if expected not in content.splitlines():
         raise SystemExit(f"the generated definition does not filter to {entry['header']}")
     warnings = [d["message"] for d in response.get("diagnostics", []) if d.get("severity") == "warning"]
-    return content, warnings
+    return with_import_library(content, entry["import_library"]), warnings
+
+
+def with_import_library(content, import_library):
+    """Add the module's import library as cinterop linkerOpts.
+
+    The natigen request schema has no linker options yet, and cinterop ignores linker options
+    passed on its command line, so the catalog's import library is added to the definition's
+    properties (before any --- separator). The KLIB then carries it to every consumer's link.
+    """
+    if any(line.startswith("linkerOpts") for line in content.splitlines()):
+        raise SystemExit("the generated definition already has linkerOpts; drop with_import_library")
+    lines = content.splitlines(keepends=True)
+    end = next((i for i, line in enumerate(lines) if line.strip() == "---"), len(lines))
+    if end == len(lines) and lines and not lines[-1].endswith("\n"):
+        lines[-1] += "\n"
+    lines.insert(end, f"linkerOpts = -l{import_library}\n")
+    return "".join(lines)
 
 
 def main(argv=None):
