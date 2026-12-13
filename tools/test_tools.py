@@ -47,6 +47,28 @@ class GenerateModuleTest(unittest.TestCase):
             self.assertTrue(entry["reason"])
 
 
+class IntegrationHarnessTest(unittest.TestCase):
+    SOURCES = generate_module.ROOT / "integration" / "src" / "mingwX64Main" / "kotlin" / "dev" / "natigen" / "windows" / "integration"
+
+    def test_harness_lists_every_catalog_module(self):
+        import re
+        harness = (self.SOURCES / "Harness.kt").read_text()
+        listed = re.search(r"val GENERATED_MODULES = listOf\((.*?)\)", harness).group(1)
+        self.assertEqual(sorted(json.loads(generate_module.CATALOG.read_text())), sorted(re.findall(r'"([a-z0-9]+)"', listed)))
+
+    def test_every_module_has_a_cases_file_and_enough_cases(self):
+        import re
+        for module in json.loads(generate_module.CATALOG.read_text()):
+            source = (self.SOURCES / (module.capitalize() + "Cases.kt")).read_text()
+            self.assertIn(f'suite("{module}")', source)
+            self.assertGreaterEqual(len(re.findall(r"^    case\(", source, re.M)), 5, module)
+
+    def test_cases_are_registered_in_the_harness(self):
+        harness = (self.SOURCES / "Harness.kt").read_text()
+        for module in json.loads(generate_module.CATALOG.read_text()):
+            self.assertIn(f"{module}Cases()", harness)
+
+
 class InventoryTest(unittest.TestCase):
     def test_def_properties_join_continuations_and_stop_at_separator(self):
         text = "package = platform.windows\nheaders = a.h b.h \\\n    c.h\nheaderFilter = c.h\n---\nheaders = nope.h\n"
