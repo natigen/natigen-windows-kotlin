@@ -88,7 +88,9 @@ fun psapiCases(): List<TestCase> = suite("psapi") {
             val tiny = allocArray<UShortVar>(5)
             val length = K32GetModuleBaseNameW(GetCurrentProcess(), null, tiny, 4u)
             expect(length in 3u..4u) { "a 4 character buffer returned length $length" }
-            expectEquals(selfExeName().take(length.toInt()), tiny.wide().take(length.toInt()), "truncated name")
+            // Windows copies at most nSize - 1 characters and terminates the result, even though it reports nSize.
+            val truncated = tiny.wide()
+            expect(truncated.length in 3..4 && selfExeName().startsWith(truncated)) { "truncated name is '$truncated' for '${selfExeName()}'" }
         }
     }
     case("process_memory_counters_are_sane_and_track_an_allocation") {
