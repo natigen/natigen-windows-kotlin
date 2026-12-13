@@ -4,5 +4,5 @@ rootProject.name = "windows-kmp-bindings"
 include(
     ":toolhelp", ":psapi",
     ":iphlpapi", ":wtsapi", ":userenv", ":powrprof", ":pdh", ":sddl", ":aclapi", ":winevt",
-    ":sample",
+    ":sample", ":integration",
 )

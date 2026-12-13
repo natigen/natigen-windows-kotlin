@@ -12,6 +12,7 @@ _llvmMajor:        "18"
 _kotlinVersion:    "2.5.0"
 _natigenKotlin:    "$PWD/natigen-kotlin/cli/build/bin/linuxX64/releaseExecutable/natigen.kexe"
 _sampleExe:        "sample/build/bin/mingwX64/releaseExecutable/sample.exe"
+_integrationExe:   "integration/build/bin/mingwX64/releaseExecutable/integration.exe"
 
 workflows: ci: {
 	name: "CI"
@@ -62,9 +63,10 @@ workflows: ci: {
 					name: "Fetch the Kotlin/Native MinGW-w64 sysroot"
 					run:  "echo 'fun main() {}' > $RUNNER_TEMP/fetch.kt && mise x -- $HOME/.konan/kotlin-native-prebuilt-linux-x86_64-\(_kotlinVersion)/bin/kotlinc-native -target mingw_x64 $RUNNER_TEMP/fetch.kt -o $RUNNER_TEMP/fetch"
 				},
-				{name: "Generate definitions and link sample.exe", run: "mise x -- gradle :sample:linkReleaseExecutableMingwX64 -PnatigenKotlin=\(_natigenKotlin) --console=plain"},
+				{name: "Generate definitions and link sample.exe and integration.exe", run: "mise x -- gradle :sample:linkReleaseExecutableMingwX64 :integration:linkReleaseExecutableMingwX64 -PnatigenKotlin=\(_natigenKotlin) --console=plain"},
 				{name: "Check PE imports", run: "python3 tools/verify_imports.py \(_sampleExe) --objdump /usr/lib/llvm-\(_llvmMajor)/bin/llvm-objdump"},
 				{uses: "actions/upload-artifact@v4", with: {name: "sample-mingwX64", path: _sampleExe, "if-no-files-found": "error"}},
+				{uses: "actions/upload-artifact@v4", with: {name: "integration-mingwX64", path: _integrationExe, "if-no-files-found": "error"}},
 			]
 		}
 		runtime: {
@@ -73,7 +75,10 @@ workflows: ci: {
 			"runs-on": "windows-2025"
 			steps: [
 				{uses: "actions/download-artifact@v4", with: name: "sample-mingwX64"},
-				{name: "Run", run: "./sample.exe", shell: "pwsh"},
+				{uses: "actions/download-artifact@v4", with: name: "integration-mingwX64"},
+				{name: "Run sample.exe", run: "./sample.exe", shell: "pwsh"},
+				// The harness prints PASS, FAIL or SKIP per case and exits nonzero if any case fails.
+				{name: "Run the integration tests", run: "./integration.exe", shell: "pwsh"},
 			]
 		}
 		tools: {
