@@ -84,10 +84,11 @@ fun psapiCases(): List<TestCase> = suite("psapi") {
     }
     case("module_name_is_truncated_to_a_small_buffer") {
         memScoped {
-            val tiny = allocArray<UShortVar>(4)
+            // The buffer has a fifth, zeroed character so that a name cut off without a terminator still reads back.
+            val tiny = allocArray<UShortVar>(5)
             val length = K32GetModuleBaseNameW(GetCurrentProcess(), null, tiny, 4u)
-            expect(length in 1u..3u) { "a 4 character buffer returned length $length" }
-            expectEquals(selfExeName().take(length.toInt()), tiny.wide(), "truncated name")
+            expect(length in 3u..4u) { "a 4 character buffer returned length $length" }
+            expectEquals(selfExeName().take(length.toInt()), tiny.wide().take(length.toInt()), "truncated name")
         }
     }
     case("process_memory_counters_are_sane_and_track_an_allocation") {

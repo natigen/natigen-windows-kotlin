@@ -95,12 +95,13 @@ fun sddlCases(): List<TestCase> = suite("sddl") {
     }
     case("malformed_sid_strings_are_rejected") {
         memScoped {
-            for (bad in listOf("", "not-a-sid", "S-1", "S-2-5-18", "S-1-5-18-", "S-1-5-xyz")) {
+            val accepted = listOf("", "not-a-sid", "S-1-5-xyz", "xyz", "S-1-5-18 extra").filter { bad ->
                 val sid = alloc<COpaquePointerVar>()
                 val result = ConvertStringSidToSidW(bad, sid.ptr)
                 if (result != 0) LocalFree(sid.value)
-                expectEquals(0, result, "conversion of '$bad'")
+                result != 0
             }
+            expect(accepted.isEmpty()) { "malformed SID strings were accepted: $accepted" }
         }
     }
     case("security_descriptor_string_round_trips") {

@@ -56,7 +56,8 @@ fun powrprofCases(): List<TestCase> = suite("powrprof") {
         memScoped {
             val caps = alloc<SYSTEM_POWER_CAPABILITIES>()
             expect(GetPwrCapabilities(caps.ptr).toInt() != 0) { "GetPwrCapabilities failed: error ${lastError()}" }
-            expect(caps.ProcessorMaxThrottle.toInt() in 1..MAX_PERCENT) { "max throttle is ${caps.ProcessorMaxThrottle}" }
+            // Virtual machines report 0 when the processor cannot be throttled.
+            expect(caps.ProcessorMaxThrottle.toInt() in 0..MAX_PERCENT) { "max throttle is ${caps.ProcessorMaxThrottle}" }
             expect(caps.ProcessorMinThrottle <= caps.ProcessorMaxThrottle) { "min throttle ${caps.ProcessorMinThrottle} > max ${caps.ProcessorMaxThrottle}" }
             // Runners usually have no battery; this reports it instead of requiring either value.
             println("INFO powrprof: batteries present = ${caps.SystemBatteriesPresent.toInt() != 0}, S4 = ${caps.SystemS4.toInt() != 0}, S5 = ${caps.SystemS5.toInt() != 0}")

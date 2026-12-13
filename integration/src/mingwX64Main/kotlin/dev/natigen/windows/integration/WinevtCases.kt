@@ -39,9 +39,9 @@ private const val ERROR_EVT_CHANNEL_NOT_FOUND = 15007u
 private const val ERROR_EVT_INVALID_QUERY = 15001u
 private const val ERROR_ACCESS_DENIED_CODE = 5u
 
-/** Index of EvtSystemEventID in the system render context, and the EVT_VARIANT type code for UInt16. */
-private const val EVT_SYSTEM_EVENT_ID = 1
-private const val EVT_VAR_TYPE_UINT16 = 8u
+/** Index of EvtSystemEventID in the system render context (after the provider name and GUID), and the EVT_VARIANT type code for UInt16. */
+private const val EVT_SYSTEM_EVENT_ID = 2
+private const val EVT_VAR_TYPE_UINT16 = 6u
 
 /** sizeof(EVT_VARIANT): an 8 byte value, a count and a type. */
 private const val EVT_VARIANT_BYTES = 16
